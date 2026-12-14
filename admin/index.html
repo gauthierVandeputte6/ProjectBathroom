@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Beheer — Alke</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><img src="/site/assets/img/logo.png" alt="Alke"><span>Websitebeheer</span></div>
+  <nav id="nav"></nav>
+</aside>
+<div id="main">
+  <header id="bar">
+    <button type="button" id="menu" class="btn ghost" aria-label="Menu">☰</button>
+    <h1 id="title">Laden…</h1>
+    <span id="status" role="status"></span>
+    <a id="view" class="btn ghost" target="alke-voorbeeld" href="/site/index.html">Bekijk pagina</a>
+    <button type="button" id="undo" class="btn ghost" disabled>Ongedaan maken</button>
+    <button type="button" id="save" class="btn" disabled>Bewaren</button>
+  </header>
+  <div id="content"></div>
+</div>
+<dialog id="picker"></dialog>
+<div id="toast" role="alert"></div>
+<script src="/schema.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

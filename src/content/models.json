@@ -1,0 +1,1187 @@
+{
+  "items": [
+    {
+      "slug": "quadro-m1",
+      "collection": "quadro",
+      "name": "Quadro M1",
+      "new": false,
+      "tagline": "Eenvoud siert",
+      "paras": [
+        "Quadro, eenvoud siert. Het strakke lijnenspel van deze Quadro met vlakke fronten brengt rust in uw badkamer.",
+        "De onderkasten van 54 cm diep, met draaideuren of met lade en binnenlade, bieden verrassend veel opbergcomfort. De massief houten lade-indeling in de binnenlades onder elke waskom maakt het comfort compleet."
+      ],
+      "mat": "Mineraalmarmer",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "295 · 427 · 560 · 800"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "800 · 1000 · 1200"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "1200 · 1400 · 1600"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 tot 1800"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "543"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "80 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Quadro_M1_BENELUX_NL.pdf"
+        },
+        {
+          "label": "Mineraalmarmer en top solid wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20MINERAALMARMER%20EN%20TOPSOLID%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Mineraalmarmer",
+          "text": "Geliefd bij consument en ontwerper. Glanzend wit, zeer goed bestand tegen krassen en slijtage en lang bestand tegen de meeste huishoudelijke chemicaliën. De dikte van 80 mm geeft het blad een heel robuust uiterlijk."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-126",
+        "nw-127",
+        "nw-005",
+        "nw-006",
+        "nw-034",
+        "nw-035",
+        "nw-037"
+      ]
+    },
+    {
+      "slug": "quadro-m2",
+      "collection": "quadro",
+      "name": "Quadro M2",
+      "new": false,
+      "tagline": "Slank afgewerkt",
+      "paras": [
+        "Quadro, eenvoud siert. Het strakke lijnenspel van deze Quadro met vlakke fronten brengt rust in uw badkamer.",
+        "De onderkasten van 54 cm diep, met draaideuren of met lade en binnenlade, bieden verrassend veel opbergcomfort. De massief houten lade-indeling in de binnenlades onder elke waskom maakt het comfort compleet."
+      ],
+      "mat": "Mineraalmarmer",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "295 · 427 · 560 · 800"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "800 · 1000 · 1200"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 · 1400 · 1600"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "543"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "15 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Quadro_M2_BENELUX_NL.pdf"
+        },
+        {
+          "label": "Mineraalmarmer en top solid wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20MINERAALMARMER%20EN%20TOPSOLID%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Mineraalmarmer",
+          "text": "Verkrijgbaar in glanzende uitvoering of in matte top solid. Zeer goed bestand tegen krassen en slijtage. De dikte van 15 mm zorgt voor een heel slanke afwerking van uw badmeubel."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "nw-100",
+      "photos": [
+        "nw-047",
+        "nw-100",
+        "nw-049"
+      ]
+    },
+    {
+      "slug": "quadro-c1",
+      "collection": "quadro",
+      "name": "Quadro C1",
+      "new": false,
+      "tagline": "Keramiek, puur en sterk",
+      "paras": [
+        "Quadro, eenvoud siert. Het strakke lijnenspel van deze Quadro met vlakke fronten brengt rust in uw badkamer.",
+        "De onderkasten van 54 cm diep, met draaideuren of met lade en binnenlade, bieden verrassend veel opbergcomfort. De massief houten lade-indeling in de binnenlades onder elke waskom maakt het comfort compleet."
+      ],
+      "mat": "Keramiek",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "295 · 427 · 560 · 800"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "700 · 900 · 1050"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 · 1400"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "543"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "50 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Quadro_C1_BENELUX_NL.pdf"
+        },
+        {
+          "label": "Keramische wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20KERAMISCHE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Keramiek",
+          "text": "Gebakken klei met een kras- en hittebestendige glazuurlaag. Bijzonder onderhoudsvriendelijk, zeer slijtvast, UV-bestendig en voor de volle 100% recycleerbaar."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "nw-103",
+      "photos": [
+        "nw-103",
+        "nw-072",
+        "nw-073",
+        "nw-074",
+        "nw-075",
+        "nw-076",
+        "nw-077"
+      ]
+    },
+    {
+      "slug": "quadro-opbouwwaskommen",
+      "collection": "quadro",
+      "name": "Quadro opbouwwaskommen",
+      "new": false,
+      "tagline": "De compositie van uw dromen",
+      "paras": [
+        "Met onze opzetwaskommen zijn er nog meer combinaties mogelijk. Kies uit ronde, ovale of vierkante kommen.",
+        "Ze zijn combineerbaar met de Quadro-onderkasten en met de zwarte open kaders in metaal, los of samen met een wastafelblad."
+      ],
+      "mat": "Opbouwwaskom",
+      "specs": [
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 tot 2400"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "1000 tot 2400"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "rond 1000 tot 2400, vierkant en ovaal 1200 tot 2400"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "543"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische informatie opvragen",
+          "url": "mailto:info@alke.be?subject=Technische%20fiche%20Quadro%20opbouwwaskommen"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-081",
+        "nw-082",
+        "nw-083",
+        "nw-084",
+        "nw-085",
+        "nw-088",
+        "nw-089",
+        "nw-090",
+        "nw-091",
+        "nw-093"
+      ]
+    },
+    {
+      "slug": "square-m8",
+      "collection": "square",
+      "name": "Square M8",
+      "new": false,
+      "tagline": "Pure elegantie",
+      "paras": [
+        "Square, een eigentijds, strak design. Pure elegantie met een mooi ritme door de horizontale opbouw van de meubelen.",
+        "De onderkasten met deuren of lades en een vlakke afwerking zijn slechts 46 cm diep en maken een heel slanke opstelling mogelijk. De massief houten lade-indeling onder elke waskom geeft net dat tikkeltje meer ruimte."
+      ],
+      "mat": "Mineraalmarmer",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "267 · 399 · 560 · 854"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "800 · 900 · 1000 · 1200"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "900 · 1000 · 1200 · 1400 · 1600 · 1800"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 tot 2000 (per 200)"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "15 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Square_M8_NL.pdf"
+        },
+        {
+          "label": "Mineraalmarmer en top solid wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20MINERAALMARMER%20EN%20TOPSOLID%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Mineraalmarmer",
+          "text": "Hoogwaardige mineralen verbonden met polyester. De door en door gekleurde bovenlaag wordt samen met de dragende structuur gegoten, waardoor waskom en blad naadloos in elkaar overgaan. Hoogglans gepolijst of in matte top solid."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-099"
+      ]
+    },
+    {
+      "slug": "square-c2",
+      "collection": "square",
+      "name": "Square C2",
+      "new": false,
+      "tagline": "Ultradun keramiek",
+      "paras": [
+        "Square, een eigentijds, strak design. Pure elegantie met een mooi ritme door de horizontale opbouw van de meubelen.",
+        "De onderkasten met deuren of lades en een vlakke afwerking zijn slechts 46 cm diep en maken een heel slanke opstelling mogelijk. De massief houten lade-indeling onder elke waskom geeft net dat tikkeltje meer ruimte."
+      ],
+      "mat": "Keramiek",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "267 · 399 · 560 · 854"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 · 750 · 800 · 900 · 1000 · 1200"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "900 · 1200"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "15 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Square_C2_2022_NL.pdf"
+        },
+        {
+          "label": "Keramische wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20KERAMISCHE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Keramiek",
+          "text": "Zowel een klassiek als een vernieuwend materiaal en bijzonder onderhoudsvriendelijk. Kras-, hitte- en UV-bestendig, ook na vele jaren. De ultradunne look past in een klassieke én een moderne badkamer."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-101",
+        "nw-102",
+        "nw-106"
+      ]
+    },
+    {
+      "slug": "square-c4",
+      "collection": "square",
+      "name": "Square C4",
+      "new": false,
+      "tagline": "Robuust keramiek",
+      "paras": [
+        "Square, een eigentijds, strak design. Pure elegantie met een mooi ritme door de horizontale opbouw van de meubelen.",
+        "De onderkasten met deuren of lades en een vlakke afwerking zijn slechts 46 cm diep en maken een heel slanke opstelling mogelijk. De massief houten lade-indeling onder elke waskom geeft net dat tikkeltje meer ruimte."
+      ],
+      "mat": "Keramiek",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "267 · 399 · 560 · 854"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 · 800 · 1000 · 1200"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 · 1400"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "50 mm"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Square_C4_NL.pdf"
+        },
+        {
+          "label": "Keramische wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20KERAMISCHE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Keramiek",
+          "text": "Bijzonder onderhoudsvriendelijk, kras-, hitte- en UV-bestendig. Met 50 mm dikte heeft dit blad een iets robuustere look."
+        },
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-108"
+      ]
+    },
+    {
+      "slug": "balance",
+      "collection": "designers",
+      "name": "Balance",
+      "new": false,
+      "tagline": "Perfectie in balans met maatwerk",
+      "paras": [
+        "Balance is ons nieuwste meubelconcept: een harmonie tussen functionaliteit en stijl.",
+        "Met een bladdiepte van 51 cm past Balance precies tussen Square en Quadro. Dankzij de slimme greeplijst bovenaan opent u uw meubelfronten nog vlotter.",
+        "Kies uit keramiek, mineraalmarmer, top solid en solid surface. Ons maatwerk in solid surface laat wastafelbladen met één of twee waskommen toe, tot 360 cm breed."
+      ],
+      "mat": "Designers collection",
+      "specs": [
+        {
+          "label": "Diepte wastafelblad",
+          "value": "51 cm"
+        },
+        {
+          "label": "Maatwerk in solid surface",
+          "value": "tot 360 cm breed"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Balance_2026_NL.pdf"
+        },
+        {
+          "label": "Solid surface wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20SOLID%20SURFACE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-109",
+        "nw-111",
+        "nw-113",
+        "nw-117"
+      ]
+    },
+    {
+      "slug": "quadro-dc",
+      "collection": "designers",
+      "name": "Quadro Designers collection",
+      "new": false,
+      "tagline": "Uw badkamer, op uw lijf geschreven",
+      "paras": [
+        "De logische aanvulling op de Quadro-reeksen, voor wie een volledig persoonlijke invulling zoekt.",
+        "Een extra hangkast tovert een verloren hoekje om tot een handige bergruimte. Een dressoir of een perfect aansluitende extra onderkast met doorlopende greeplijst en ledverlichting geeft extra allure.",
+        "Een solid surface wastafelblad is de finishing touch. Met de S11-waskom is het verkrijgbaar in 7 matte en 12 houtdecors: wastafel en meubel versmelten tot één monochroom geheel."
+      ],
+      "mat": "Solid surface",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "133 · 295 · 427 · 560 · 800"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 tot 3600"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "900 tot 3600"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 tot 3600"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "543"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "12 mm"
+        },
+        {
+          "label": "Waskommen",
+          "value": "S11 · S1 · S2 · S3 (W3 = zonder kraangat) · S4 · S5 · S6 · S7 · W8"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Quadro_S1-2-3-4-5-6-7_BENELUX_NL.pdf"
+        },
+        {
+          "label": "Alle wastafels op een rij",
+          "url": "https://storage.shuttle.be/alke/2021/QUADRO%20SOLID%20SURFACE%20VERKOOPSCONCEPT_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "nw-107",
+      "photos": [
+        "nw-120",
+        "nw-107",
+        "nw-121",
+        "nw-122",
+        "nw-126",
+        "nw-127",
+        "nw-005",
+        "nw-006",
+        "nw-034",
+        "nw-035",
+        "nw-037",
+        "nw-038"
+      ]
+    },
+    {
+      "slug": "pure-dc",
+      "collection": "designers",
+      "name": "Pure Designers collection",
+      "new": false,
+      "tagline": "Ongeëvenaarde aandacht voor detail",
+      "paras": [
+        "Bij Pure komen tijdloze elegantie en minimalistisch design samen. De inspiratie komt uit de puurheid en sereniteit van de natuur.",
+        "Het verfijnde verticale lijnenspel op de massieve fronten brengt een serene sfeer, ver weg van de dagelijkse drukte.",
+        "Een waterafstotende en krasbestendige vernislaag zorgt ervoor dat het hout zijn schoonheid behoudt."
+      ],
+      "mat": "Massief hout",
+      "specs": [],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Pure_DC_2024_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "106, 52, 9, 101",
+      "hero": "nw-110",
+      "photos": [
+        "nw-110",
+        "nw-047",
+        "nw-049",
+        "nw-072",
+        "nw-073",
+        "nw-074",
+        "nw-075",
+        "nw-076",
+        "nw-077"
+      ]
+    },
+    {
+      "slug": "balance-dc",
+      "collection": "designers",
+      "name": "Balance Designers collection",
+      "new": false,
+      "tagline": "Evenwicht, op uw maat",
+      "paras": [
+        "De lijnen van Balance, uitgebreid met alle vrijheid van de Designers collection.",
+        "Uw dealer stelt samen met u een geheel samen dat precies in uw ruimte past."
+      ],
+      "mat": "Designers collection",
+      "specs": [],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Balance_DC_2024_NL.pdf"
+        },
+        {
+          "label": "Solid surface wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20SOLID%20SURFACE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-088",
+        "nw-089",
+        "nw-090",
+        "nw-091",
+        "nw-093"
+      ]
+    },
+    {
+      "slug": "square-dc",
+      "collection": "designers",
+      "name": "Square Designers collection",
+      "new": false,
+      "tagline": "Voor een persoonlijke toets",
+      "paras": [
+        "Een naadloze uitbreiding op de Square badkamerkasten. U kiest en combineert in alle vrijheid.",
+        "Een hogere of smallere onderkast met een extra breed dressoir, een dubbele hangkast of een bijpassende commode: u creëert persoonlijke accenten met extra comfort.",
+        "Met de S11-waskom is solid surface verkrijgbaar in 7 matte en 12 houtdecors: wastafel en meubel versmelten tot één monochroom geheel."
+      ],
+      "mat": "Solid surface",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "133 · 267 · 399 · 560 · 854"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 tot 3600"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "900 tot 3600"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 tot 3600"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        },
+        {
+          "label": "Dikte wastafelblad",
+          "value": "12 mm"
+        },
+        {
+          "label": "Waskommen",
+          "value": "S11 · S1 · S2 · W3 · S4 · W5 · S6 · S7"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Tech_Info_Square_S1-2-4-6-7-W-3-5_BENELUX_NL.pdf"
+        },
+        {
+          "label": "Alle wastafels op een rij",
+          "url": "https://storage.shuttle.be/alke/2021/SQUARE%20SOLID%20SURFACE%20VERKOOPSCONCEPT_NL.pdf"
+        }
+      ],
+      "points": [
+        {
+          "title": "Zwevend tablet",
+          "text": "Inclusief staal verzinkte plankdragers, eenvoudig te monteren dankzij de excentrische hoogteverstelling. Diepte 165 mm, breedte 35 tot 240 cm. Onder meer geschikt voor plaatsing naast Alke-spiegel- en hangkasten."
+        }
+      ],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-099",
+        "nw-101",
+        "nw-102",
+        "nw-106",
+        "nw-108",
+        "nw-109",
+        "nw-111",
+        "nw-113",
+        "nw-117",
+        "nw-120"
+      ]
+    },
+    {
+      "slug": "play-deuren",
+      "collection": "play-it",
+      "name": "Play",
+      "new": false,
+      "tagline": "Eenvoudig maar compleet",
+      "paras": [
+        "Play heeft vlakke fronten met deuren of lades en is een van de weinige Alke-concepten met greep. Het meubel is 46 cm diep.",
+        "Combineer met een wastafel in keramiek C2, mineraalmarmer of top solid M8 of solid surface S4, met één of twee waskommen.",
+        "Kies uit vier spiegelelementen met verlichting en vervolledig uw opstelling met handdoekhouders of een hoge of halfhoge kast."
+      ],
+      "mat": "Met greep",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "560"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 · 800"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Play-it_Play_NL_2024.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-126",
+        "nw-127",
+        "nw-005",
+        "nw-006",
+        "nw-034"
+      ]
+    },
+    {
+      "slug": "new-flush-pure",
+      "collection": "play-it",
+      "name": "New Flush Pure",
+      "new": false,
+      "tagline": "Natuur in uw woning",
+      "paras": [
+        "New Flush Pure brengt de puurheid van de natuur in uw toiletruimte.",
+        "Het verfijnde lijnenspel brengt rust, klasse en harmonie in het kleinste kamertje van uw woning."
+      ],
+      "mat": "Toiletmeubel",
+      "specs": [
+        {
+          "label": "Breedte (mm)",
+          "value": "400"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "230"
+        },
+        {
+          "label": "Hoogte (mm)",
+          "value": "560"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/Fiche_New%20Flush_Play_2023_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "106, 52, 9, 101",
+      "hero": "",
+      "photos": [
+        "nw-035",
+        "nw-037",
+        "nw-038"
+      ]
+    },
+    {
+      "slug": "play-square",
+      "collection": "play-it",
+      "name": "Square-Play",
+      "new": false,
+      "tagline": "Slank en tijdloos",
+      "paras": [
+        "Greeploze, vlakke fronten die perfect passen in een strakke badkamer. De onderkasten zijn 46 cm diep, met push-open fronten of praktische lades.",
+        "Wastafels naar keuze: keramiek C2 (15 mm), C4 (50 mm) of C5 (110 mm), glanzend mineraalmarmer of matte top solid M8 (15 mm) en solid surface S4 (12 mm).",
+        "Eén waskom centraal of decentraal, of twee waskommen, in twee hoogtelijnen: space-line en slim-line."
+      ],
+      "mat": "Greeploos",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "560 · 399"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "600 · 800 · 1000 · 1200"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "900 · 1200"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 · 1400 · 1600"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "460"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Square%20Play_2026_NL.pdf"
+        },
+        {
+          "label": "Keramische wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20KERAMISCHE%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "nw-116",
+      "photos": [
+        "nw-116",
+        "nw-047",
+        "nw-049",
+        "nw-072",
+        "nw-073",
+        "nw-074",
+        "nw-075",
+        "nw-076",
+        "nw-077"
+      ]
+    },
+    {
+      "slug": "play-hover",
+      "collection": "play-it",
+      "name": "Hover",
+      "new": true,
+      "tagline": "Een licht en zwevend lijnenspel",
+      "paras": [
+        "Hover dankt zijn karakter aan de slanke, zwevende vormgeving. Het meubel oogt licht en laat de vloer visueel doorlopen, waardoor de badkamer ruimer en rustiger aanvoelt.",
+        "De minimalistische fronten en verfijnde verhoudingen maken Hover tot een sobere blikvanger die zich moeiteloos laat combineren."
+      ],
+      "mat": "Zwevend design",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "427"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-081",
+        "nw-082",
+        "nw-083"
+      ]
+    },
+    {
+      "slug": "play-allineo",
+      "collection": "play-it",
+      "name": "Allineo",
+      "new": true,
+      "tagline": "Strakke belijning, toegankelijk uitgevoerd",
+      "paras": [
+        "Allineo vertaalt een verfijnd, horizontaal lijnenspel naar een toegankelijke uitvoering in hoogwaardig melamine.",
+        "Fronten en korpus vormen een rustig geheel. Accenten in massief eikenhout voegen warmte en tastbare kwaliteit toe, zonder het strakke karakter te doorbreken."
+      ],
+      "mat": "Melamine en massief eik",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "590"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [],
+      "points": [],
+      "colors": "97, 99, 103, 105, 106",
+      "hero": "nw-118",
+      "photos": [
+        "nw-084",
+        "nw-085",
+        "nw-088",
+        "nw-089",
+        "nw-090",
+        "nw-118"
+      ]
+    },
+    {
+      "slug": "play-incastro",
+      "collection": "play-it",
+      "name": "Incastro",
+      "new": true,
+      "tagline": "Slim kaderdesign voor iedere ruimte",
+      "paras": [
+        "Houdt u van het verfijnde kaderdesign van Contour, maar zoekt u een onderhoudsvriendelijke en toegankelijkere uitvoering? Dan is Incastro een doordachte keuze, met een onzichtbaar geïntegreerde greeplijst.",
+        "De inliggende fronten laten toe het meubel zonder paslat tot tegen een zijwand of in een hoek te plaatsen. Het ladefront raakt de muur niet en blijft comfortabel openen."
+      ],
+      "mat": "Kaderdesign in melamine",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "590"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [],
+      "points": [],
+      "colors": "97, 99, 103, 105, 106",
+      "hero": "nw-004",
+      "photos": [
+        "nw-127",
+        "nw-005",
+        "nw-006",
+        "nw-034"
+      ]
+    },
+    {
+      "slug": "play-contour",
+      "collection": "play-it",
+      "name": "Contour",
+      "new": true,
+      "tagline": "Vakmanschap tot in de kleinste details",
+      "paras": [
+        "Contour combineert een strak kaderdesign met de warme, natuurlijke uitstraling van echt houtfineer.",
+        "De fronten zijn omlijst met massief eikenhout. De bovenste lijst is subtiel uitgewerkt als geïntegreerde greeplijst, zodat het lijnenspel rustig en greeploos blijft.",
+        "Fineer, massief hout en verfijnde detaillering geven Contour een tijdloze uitstraling en een tastbaar gevoel van kwaliteit."
+      ],
+      "mat": "Houtfineer en massief eik",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "427 · 590"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [],
+      "points": [],
+      "colors": "52, 9, 101, 106",
+      "hero": "nw-007",
+      "photos": [
+        "nw-007",
+        "nw-035",
+        "nw-037",
+        "nw-038",
+        "nw-047"
+      ]
+    },
+    {
+      "slug": "play-pure",
+      "collection": "play-it",
+      "name": "Pure",
+      "new": true,
+      "tagline": "Een krachtig lijnenspel in massief eikenhout",
+      "paras": [
+        "De fronten in massief eikenhout combineren groeven van verschillende breedtes en dieptes tot een ritmisch en verfijnd verticaal lijnenspel.",
+        "Het korpus wordt uitgevoerd in een bijpassend melaminedecor. De eiken fronten worden zorgvuldig ingekleurd en mat vernist, zodat hun natuurlijke uitstraling lang behouden blijft."
+      ],
+      "mat": "Massief eik",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "427 · 590"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Pure_2024_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "106, 52, 9, 101",
+      "hero": "",
+      "photos": [
+        "nw-049",
+        "nw-072",
+        "nw-073",
+        "nw-074",
+        "nw-075",
+        "nw-076",
+        "nw-077"
+      ]
+    },
+    {
+      "slug": "play-onda-grip",
+      "collection": "play-it",
+      "name": "Onda Grip",
+      "new": true,
+      "tagline": "Zachte lijnen, een krachtige uitstraling",
+      "paras": [
+        "Onda is geïnspireerd op de vloeiende beweging van een golf. De afgeronde vorm van meubel en wastafelblad creëert een zacht, harmonieus geheel.",
+        "Onda Grip heeft een subtiele metalen handgreep. Bij iedere levering ontvangt u een zwarte én een witte uitvoering, zodat u zelf het accent kiest."
+      ],
+      "mat": "Met metalen greep",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "427"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/2021/Play/Onda/T-Fiche_Onda_2024_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "20, 97, 99, 29",
+      "hero": "",
+      "photos": [
+        "nw-082",
+        "nw-083",
+        "nw-084",
+        "nw-085",
+        "nw-088"
+      ]
+    },
+    {
+      "slug": "play-onda",
+      "collection": "play-it",
+      "name": "Onda",
+      "new": true,
+      "tagline": "Zachte lijnen, een krachtige uitstraling",
+      "paras": [
+        "Onda is geïnspireerd op de vloeiende beweging van een golf. De afgeronde vorm van meubel en wastafelblad doorbreekt de traditionele rechte lijnen van de badkamer.",
+        "De rustige materiaal- en kleurkeuze houdt het ontwerp elegant en tijdloos: architecturale vormgeving met een warme, toegankelijke uitstraling."
+      ],
+      "mat": "Afgeronde vormen",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "427"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/2021/Play/Onda/T-Fiche_Onda_2024_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "20, 97, 99, 29",
+      "hero": "nw-032",
+      "photos": [
+        "nw-005",
+        "nw-006",
+        "nw-034",
+        "nw-035",
+        "nw-032",
+        "nw-037",
+        "nw-038",
+        "nw-047",
+        "nw-049",
+        "nw-072"
+      ]
+    },
+    {
+      "slug": "play-balance",
+      "collection": "play-it",
+      "name": "Play-it Balance",
+      "new": true,
+      "tagline": "Comfort perfect in balans",
+      "paras": [
+        "Balance combineert een ruime keuze aan wastafelbladen met een ontwerp waarin ergonomie en gebruiksgemak centraal staan.",
+        "De geïntegreerde greeplijst bovenaan het ladefront laat de lade comfortabel openen en houdt het lijnenspel rustig. De royale meubelhoogte biedt veel opbergruimte."
+      ],
+      "mat": "Greeplijst",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "295 · 427 · 590 · 650"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "515"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/T-Fiche_Balance_2026_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-073",
+        "nw-074",
+        "nw-075"
+      ]
+    },
+    {
+      "slug": "play-quadro",
+      "collection": "play-it",
+      "name": "Quadro-Play",
+      "new": false,
+      "tagline": "Voor veel ruimte",
+      "paras": [
+        "De onderkast van 54 cm diep is verkrijgbaar met budgetvriendelijke vlakke deuren of ruime lades. Geniet van veel opbergcomfort.",
+        "Breid uit met één of meerdere halfhoge of hoge kasten.",
+        "Wastafels naar keuze: glanzend mineraalmarmer M1, mineraalmarmer of matte top solid M2, keramiek C1 of matte solid surface S4, in twee hoogtelijnen: space-line en slim-line."
+      ],
+      "mat": "54 cm diep",
+      "specs": [
+        {
+          "label": "Hoogte onderkast (mm, zonder plint)",
+          "value": "560 · 427"
+        },
+        {
+          "label": "Waskom centraal (mm)",
+          "value": "800 · 900 (enkel C1) · 1000 · 1200"
+        },
+        {
+          "label": "Waskom links of rechts (mm)",
+          "value": "1200 · 1400 (enkel M1)"
+        },
+        {
+          "label": "Dubbele waskom (mm)",
+          "value": "1200 · 1400 · 1600"
+        },
+        {
+          "label": "Diepte (mm)",
+          "value": "540"
+        }
+      ],
+      "files": [
+        {
+          "label": "Technische fiche",
+          "url": "https://storage.shuttle.be/alke/pdf/9224-24_T-Fiche_Quadro_Play_2024_NL.pdf"
+        },
+        {
+          "label": "Mineraalmarmer en top solid wastafelbladen",
+          "url": "https://storage.shuttle.be/alke/2021/ALKE%20MINERAALMARMER%20EN%20TOPSOLID%20WASTAFELBLADEN_NL.pdf"
+        }
+      ],
+      "points": [],
+      "colors": "alle",
+      "hero": "",
+      "photos": [
+        "nw-076",
+        "nw-077",
+        "nw-081",
+        "nw-082",
+        "nw-083",
+        "nw-084",
+        "nw-085",
+        "nw-088",
+        "nw-089"
+      ]
+    }
+  ]
+}

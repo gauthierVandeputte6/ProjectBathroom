@@ -1,0 +1,94 @@
+{
+  "title": "Over Alke",
+  "text": "De enige norm voor Alke is de perfectie.",
+  "photo": "nw-033",
+  "label": "Familiebedrijf",
+  "description": "Alke is een Belgisch familiebedrijf uit Menen en maakt al meer dan vijftig jaar badmeubelen.",
+  "blocks": [
+    {
+      "title": "Keizer in het rijk der badkamers",
+      "paras": [
+        "Koen, Hans en Bart De Keyzer stapten in de zaak van hun vader Willy. Zo groeide Group De Keyzer: een gezond, modern bedrijf met meer dan honderd enthousiaste medewerkers en een productie-eenheid van ruim drie hectare.",
+        "Al meer dan vijftig jaar ontwerpt en maakt de familie De Keyzer de badmeubelen van Alke, met een passie voor duurzame materialen en vooruitstrevende technieken, in samenwerking met toonaangevende ontwerpers.",
+        "Comfort zonder compromis, kwaliteit zonder toegevingen."
+      ],
+      "button": {
+        "label": "",
+        "link": ""
+      },
+      "photo": "nw-090",
+      "alt": "Koen, Hans en Bart De Keyzer"
+    },
+    {
+      "title": "Eén team van talenten",
+      "paras": [
+        "Een bedrijf is maar zo sterk als zijn zwakste schakel. Daarom blijven wij investeren in onze mensen. Jong, creatief talent werkt samen met jarenlange ervaring, met één doel: u de beste service bieden.",
+        "Ons zustermerk Dekeyzer legt diezelfde finesse in keuken en interieur."
+      ],
+      "button": {
+        "label": "Ontdek Dekeyzer",
+        "link": "https://dekeyzer.be"
+      },
+      "photo": "nw-091",
+      "alt": "Het team van Alke"
+    },
+    {
+      "title": "100 % Belgisch, met de K van Kwaliteit",
+      "paras": [
+        "Een flexibel aanbod, een streng kwaliteitsbeleid in onze eigen productie, enkel de meest duurzame materialen en relaties op lange termijn.",
+        "Een Alke-badmeubel staat voor duurzaamheid, veiligheid, gebruikscomfort en een hoog designgehalte. Al onze meubelen zijn beschermd tegen waterschade door het gepatenteerde Water Resistant System en al ons hout is PEFC-gecertificeerd."
+      ],
+      "button": {
+        "label": "",
+        "link": ""
+      },
+      "photo": "nw-093",
+      "alt": "Detail van eiken latten"
+    },
+    {
+      "title": "De Designers Collection, moeder van alle maatwerk",
+      "paras": [
+        "In de Designers Collection krijgen vorm en materiaal alle ruimte. De ideeën en technieken die hier ontstaan, dragen wij mee naar elk meubel dat wij op maat maken."
+      ],
+      "button": {
+        "label": "Bekijk de collectie",
+        "link": "collectie-designers.html"
+      },
+      "photo": "nw-099",
+      "alt": "Quadro uit de Designers collection"
+    },
+    {
+      "title": "Comfortabel genieten",
+      "paras": [
+        "Diversiteit kleurt de wereld, ook die van de badkamer. Strak modern, tijdloos klassiek of gedurfd modieus. Comfort, rust, warmte, evenwicht, tederheid, ruimte.",
+        "Alke wil het allemaal: voor vrouwen, voor mannen, voor ouders, voor kinderen, voor familie en voor vrienden."
+      ],
+      "button": {
+        "label": "",
+        "link": ""
+      },
+      "photo": "nw-101",
+      "alt": "Genieten in de badkamer"
+    }
+  ],
+  "facts": [
+    {
+      "number": "50+",
+      "label": "jaar badmeubelen"
+    },
+    {
+      "number": "60",
+      "label": "medewerkers"
+    },
+    {
+      "number": "3 ha",
+      "label": "eigen productie"
+    },
+    {
+      "number": "100 %",
+      "label": "Belgisch"
+    }
+  ],
+  "cta_title": "Kom en kijk",
+  "cta_text": "Al onze badkamers in één grote showroom in Menen. Een bezoek is op afspraak."
+}

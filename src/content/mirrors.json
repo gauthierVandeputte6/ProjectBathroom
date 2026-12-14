@@ -1,0 +1,317 @@
+{
+  "title": "Spiegels",
+  "text": "Goed licht en bergruimte op de juiste hoogte maken uw ochtend een stuk rustiger.",
+  "photo": "nw-023",
+  "description": "Spiegelkasten en vrijhangende spiegels van Alke, op uw maat.",
+  "cabinets": [
+    {
+      "slug": "spiegelkast-standaard",
+      "name": "Spiegelkast standaard",
+      "tag": "Licht en overzicht, dubbel gespiegeld.",
+      "paras": [
+        "Onze standaard spiegelkasten hebben één tot vijf deuren met een spiegel aan binnen- en buitenzijde en een gezandstraalde greeprand.",
+        "Achter elke deur vindt u twee glazen leggers. De IR-schakelaar en het geïntegreerde stopcontact met dubbele USB houden alles binnen handbereik."
+      ],
+      "specs": [
+        {
+          "label": "Hoogte",
+          "value": "680 mm"
+        },
+        {
+          "label": "Breedte",
+          "value": "350 tot 2400 mm"
+        },
+        {
+          "label": "Deuren",
+          "value": "1 tot 4"
+        },
+        {
+          "label": "Leggers",
+          "value": "2 in glas"
+        },
+        {
+          "label": "Inbegrepen",
+          "value": "Infraroodschakelaar en twinbox met stopcontact, USB-A en USB-C"
+        }
+      ],
+      "options": [
+        "LED-armatuur in chroom",
+        "LED-luifel met functionele verlichting",
+        "Spatrand in solid surface",
+        "LED-verlichting onder of in de kast",
+        "Extra Combibox"
+      ],
+      "hero": "nw-095",
+      "photos": [
+        "nw-095",
+        "nw-041",
+        "nw-060",
+        "nw-022",
+        "nw-024",
+        "nw-025"
+      ]
+    },
+    {
+      "slug": "spiegelkast-basic",
+      "name": "Spiegelkast basic",
+      "tag": "Eenvoud met alles wat u nodig hebt.",
+      "paras": [
+        "De basic spiegelkast is er met één of twee deuren en één legger per deur. Een heldere, compacte oplossing voor boven uw wastafel."
+      ],
+      "specs": [
+        {
+          "label": "Hoogte",
+          "value": "680 mm"
+        },
+        {
+          "label": "Breedte",
+          "value": "400 tot 1800 mm"
+        },
+        {
+          "label": "Deuren",
+          "value": "1 tot 3"
+        },
+        {
+          "label": "Legplank",
+          "value": "1 in glas"
+        }
+      ],
+      "options": [
+        "Twinbox met stopcontact en schakelaar",
+        "Twinbox met stopcontact en USB-A- en USB-C-laadpoort",
+        "LED-luifel",
+        "Verlichtingsarmatuur in chroom of zwart"
+      ],
+      "hero": "nw-026",
+      "photos": [
+        "nw-026",
+        "nw-027",
+        "nw-036",
+        "nw-039",
+        "nw-048",
+        "nw-114",
+        "nw-005",
+        "nw-006"
+      ]
+    },
+    {
+      "slug": "spiegelkast-verhoogd",
+      "name": "Spiegelkast verhoogd",
+      "tag": "Meer hoogte, meer ruimte.",
+      "paras": [
+        "Dezelfde afwerking en hetzelfde comfort als de standaard spiegelkast, maar hoger en met drie leggers achter elke deur."
+      ],
+      "specs": [
+        {
+          "label": "Hoogte",
+          "value": "820 mm"
+        },
+        {
+          "label": "Breedte",
+          "value": "400 tot 2400 mm"
+        },
+        {
+          "label": "Deuren",
+          "value": "1 tot 4"
+        },
+        {
+          "label": "Leggers",
+          "value": "3 in glas"
+        },
+        {
+          "label": "Inbegrepen",
+          "value": "Infraroodschakelaar en twinbox met stopcontact, USB-A en USB-C"
+        }
+      ],
+      "options": [
+        "LED-armatuur in chroom",
+        "LED-luifel met functionele verlichting",
+        "Spatrand in solid surface",
+        "LED-verlichting onder of in de kast",
+        "Extra Combibox"
+      ],
+      "hero": "nw-034",
+      "photos": [
+        "nw-034",
+        "nw-035",
+        "nw-037",
+        "nw-038",
+        "nw-047",
+        "nw-049",
+        "nw-072"
+      ]
+    }
+  ],
+  "cabinet_files": [
+    {
+      "label": "Inspiratiegids 2026-2027",
+      "url": "doc:catalog"
+    },
+    {
+      "label": "Montagehandleiding",
+      "url": "doc:assembly"
+    }
+  ],
+  "free": {
+    "title": "Vrijhangende spiegels",
+    "card_text": "Van strak paneel tot organische vorm.",
+    "card_photo": "nw-094",
+    "text": "Rechthoekig, rond of organisch: kies de spiegel die u in het juiste licht zet.",
+    "photo": "nw-073",
+    "description": "Vrijhangende spiegels van Alke met geïntegreerde verlichting.",
+    "items": [
+      {
+        "id": "rechthoek-sensor",
+        "name": "Rechthoekige spiegel met sensor",
+        "paras": [
+          "Een rechthoekige spiegel met sensor, dimbare LED-verlichting in drie lichttemperaturen en apart bedienbare spiegelverwarming."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte × breedte",
+            "value": "800 × 600, 800, 1000 of 1200 mm"
+          }
+        ],
+        "photo": "nw-074"
+      },
+      {
+        "id": "verticaal",
+        "name": "Verticaal spiegelpaneel",
+        "paras": [
+          "Een smal, verticaal paneel. Optioneel met LED-luifel of een verlichtingsarmatuur in chroom of zwart."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte × breedte",
+            "value": "900 × 400 of 500 mm"
+          }
+        ],
+        "photo": "nw-075"
+      },
+      {
+        "id": "afgerond",
+        "name": "Spiegel met afgeronde hoeken",
+        "paras": [
+          "Een verticale spiegel met afgeronde hoeken en LED-verlichting rondom."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte × breedte",
+            "value": "900 × 400 of 500 mm"
+          }
+        ],
+        "photo": "nw-076"
+      },
+      {
+        "id": "rond",
+        "name": "Ronde spiegel",
+        "paras": [
+          "Een ronde spiegel met sensor, dimbare LED-verlichting in drie lichttemperaturen en apart bedienbare spiegelverwarming."
+        ],
+        "specs": [
+          {
+            "label": "Diameter",
+            "value": "600, 800 of 1000 mm"
+          }
+        ],
+        "photo": "nw-077"
+      },
+      {
+        "id": "organisch",
+        "name": "Organische spiegel",
+        "paras": [
+          "Een organisch gevormde spiegel met sensor, dimbare LED-verlichting in drie lichttemperaturen en apart bedienbare spiegelverwarming."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte × breedte",
+            "value": "550 × 800, 690 × 1000 of 800 × 1200 mm"
+          }
+        ],
+        "photo": "nw-081"
+      },
+      {
+        "id": "op-kader",
+        "name": "Spiegelpaneel op kader",
+        "paras": [
+          "Een strak spiegelpaneel op een kader, met IR-schakelaar (niet in de Play-it-reeks). Te combineren met een LED-luifel, een chromen LED-armatuur, sfeerverlichting of spiegelverwarming. Maatwerk op aanvraag."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte",
+            "value": "560 of 731 mm"
+          },
+          {
+            "label": "Breedte",
+            "value": "350 tot 2400 mm"
+          }
+        ],
+        "photo": "nw-082"
+      },
+      {
+        "id": "basic",
+        "name": "Spiegel Basic",
+        "paras": [
+          "Verchroomde zijstukken met geïntegreerde LED-verlichting geven een gelijkmatig licht. De IR-schakelaar zit rechts onderaan."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte",
+            "value": "600 mm"
+          },
+          {
+            "label": "Breedte",
+            "value": "450 tot 1400 mm"
+          }
+        ],
+        "photo": "nw-083"
+      },
+      {
+        "id": "led",
+        "name": "Spiegel met LED boven en onder",
+        "paras": [
+          "Een spiegel op kader met een lichtlijn boven en onder, bediend met een IR-schakelaar rechts onderaan."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte",
+            "value": "560 mm"
+          },
+          {
+            "label": "Breedte",
+            "value": "500 tot 2000 mm"
+          }
+        ],
+        "photo": "nw-084"
+      },
+      {
+        "id": "wing",
+        "name": "Wing",
+        "paras": [
+          "Een draaibare chromen LED-armatuur, een glazen legger en een drukschakelaar aan de rechterzijde. Het mooist samen met de meubelset Wing."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte",
+            "value": "780 mm"
+          }
+        ],
+        "photo": "nw-094"
+      },
+      {
+        "id": "wendbaar",
+        "name": "Wendbare spiegel",
+        "paras": [
+          "Ontworpen voor rolstoelgebruikers en wie minder mobiel is: een kantelbare spiegel met LED-luifel en een inox greep, zonder schakelaar."
+        ],
+        "specs": [
+          {
+            "label": "Hoogte × breedte",
+            "value": "998 × 560 mm"
+          }
+        ],
+        "photo": "nw-085"
+      }
+    ]
+  }
+}

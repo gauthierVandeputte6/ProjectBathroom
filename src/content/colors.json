@@ -1,0 +1,209 @@
+{
+  "title": "Kleuren",
+  "text": "24 afwerkingen, van effen mat tot eik en notelaar met voelbare houtnerf.",
+  "photo": "nw-080",
+  "description": "De kleurenkaart van Alke: 24 matte decors en houtdecors voor badkamermeubelen, spiegelkasten en kolomkasten.",
+  "groups": [
+    {
+      "title": "Mat (melamine)",
+      "text": "Effen, matte kleuren voor een rustig geheel.",
+      "colors": [
+        {
+          "code": "K20",
+          "name": "Mat wit",
+          "image": "kleur-k20.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K29",
+          "name": "Olijfgroen",
+          "image": "kleur-k29.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K39",
+          "name": "Rustiek rood",
+          "image": "kleur-k39.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K98",
+          "name": "Betonlook",
+          "image": "kleur-k98.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K104",
+          "name": "Old Rose",
+          "image": "kleur-k104.webp",
+          "new": true,
+          "tops_only": false
+        },
+        {
+          "code": "K45",
+          "name": "Carbon zwart",
+          "image": "kleur-k45.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K102",
+          "name": "Ivory beige",
+          "image": "kleur-k102.webp",
+          "new": true,
+          "tops_only": false
+        },
+        {
+          "code": "K78",
+          "name": "Twilight grijs",
+          "image": "kleur-k78.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K24",
+          "name": "Angora grijs",
+          "image": "kleur-k24.webp",
+          "new": false,
+          "tops_only": false
+        }
+      ]
+    },
+    {
+      "title": "Mat met voelbare houtnerf",
+      "text": "Houtdecors waarvan u de nerf ook echt voelt.",
+      "colors": [
+        {
+          "code": "K13",
+          "name": "Eik Patina wit",
+          "image": "kleur-k13.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K52",
+          "name": "Eik Gladstone",
+          "image": "kleur-k52.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K59",
+          "name": "Eik Halifax",
+          "image": "kleur-k59.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K9",
+          "name": "Eik Ombra",
+          "image": "kleur-k9.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K103",
+          "name": "Vicenza Light Oak",
+          "image": "kleur-k103.webp",
+          "new": true,
+          "tops_only": false
+        },
+        {
+          "code": "K12",
+          "name": "Eik Grigio",
+          "image": "kleur-k12.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K21",
+          "name": "Eik Halifax Tabak",
+          "image": "kleur-k21.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K105",
+          "name": "Walnut terra",
+          "image": "kleur-k105.webp",
+          "new": true,
+          "tops_only": false
+        },
+        {
+          "code": "K19",
+          "name": "Walnoot",
+          "image": "kleur-k19.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K106",
+          "name": "Cocoa timber",
+          "image": "kleur-k106.webp",
+          "new": true,
+          "tops_only": false
+        },
+        {
+          "code": "K22",
+          "name": "Eik Sherman",
+          "image": "kleur-k22.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K23",
+          "name": "Eik Halifax wit",
+          "image": "kleur-k23.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K97",
+          "name": "Eik Casella natuur",
+          "image": "kleur-k97.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K99",
+          "name": "Eik Casella bruin",
+          "image": "kleur-k99.webp",
+          "new": false,
+          "tops_only": false
+        },
+        {
+          "code": "K101",
+          "name": "Black Oak",
+          "image": "kleur-k101.webp",
+          "new": true,
+          "tops_only": false
+        }
+      ]
+    },
+    {
+      "title": "Laminaat voor tabletten",
+      "text": "Voor Solid Surface-tabletten met opbouwwaskom(men).",
+      "colors": [
+        {
+          "code": "T100",
+          "name": "Marmer Donker",
+          "image": "kleur-t100.webp",
+          "new": false,
+          "tops_only": true
+        }
+      ]
+    }
+  ],
+  "notes_title": "Goed om te weten",
+  "notes": [
+    "Een K-code is de kleur van de onderkast, spiegelkast, ledluifel en kolomkast. Een T-code is de kleur van het laminaat voor tabletten met opbouwwaskom.",
+    "Corpus en fronten worden in dezelfde afwerking uitgevoerd. Het laminaat Eik Ombra is niet meer beschikbaar.",
+    "Kleuren op een scherm kunnen afwijken van de werkelijkheid. Bekijk de stalen bij uw dealer."
+  ],
+  "photo_left": "nw-003",
+  "photo_right": "nw-125"
+}

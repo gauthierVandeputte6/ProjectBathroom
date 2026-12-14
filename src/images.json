@@ -1,0 +1,893 @@
+{
+ "nw": [
+  {
+   "f": "nw-001",
+   "w": 1440,
+   "h": 810,
+   "s": 800,
+   "src": "exgra info/26201_VICENZA LIGHT OAK_H3165-ST12.webp"
+  },
+  {
+   "f": "nw-002",
+   "w": 1440,
+   "h": 810,
+   "s": 800,
+   "src": "exgra info/26202_WALNUT TERRA_H7604-ST17.webp"
+  },
+  {
+   "f": "nw-003",
+   "w": 762,
+   "h": 794,
+   "s": 800,
+   "src": "exgra info/26203_COCOA TIMBER_H3067-ST17.jpg"
+  },
+  {
+   "f": "nw-004",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/3 SPEIGELS OVAAL, ALKE.jpg"
+  },
+  {
+   "f": "nw-005",
+   "w": 1527,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alineo, Fine wood marron, Alke , Badkamermeubelpng.jpg"
+  },
+  {
+   "f": "nw-006",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alineo, industrieel, badkamer, meubel , Alke.jpg"
+  },
+  {
+   "f": "nw-007",
+   "w": 2000,
+   "h": 1331,
+   "s": 800,
+   "src": "exgra info/Alke, Warme grijze badkamer.png"
+  },
+  {
+   "f": "nw-008",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_16_maart_2022-47.jpg"
+  },
+  {
+   "f": "nw-009",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_16_maart_2022-58.jpg"
+  },
+  {
+   "f": "nw-010",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_6_sept_2023-32.jpg"
+  },
+  {
+   "f": "nw-011",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_6_sept_2023-33.jpg"
+  },
+  {
+   "f": "nw-012",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_6_sept_2023-34.jpg"
+  },
+  {
+   "f": "nw-013",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_Jan_2020-15.jpg"
+  },
+  {
+   "f": "nw-014",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_Jan_2020-16.jpg"
+  },
+  {
+   "f": "nw-015",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_Jan_2020-20.jpg"
+  },
+  {
+   "f": "nw-016",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-117.jpg"
+  },
+  {
+   "f": "nw-017",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-121.jpg"
+  },
+  {
+   "f": "nw-018",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-138.jpg"
+  },
+  {
+   "f": "nw-019",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-140.jpg"
+  },
+  {
+   "f": "nw-020",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-141.jpg"
+  },
+  {
+   "f": "nw-021",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-145.jpg"
+  },
+  {
+   "f": "nw-022",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-186.jpg"
+  },
+  {
+   "f": "nw-023",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-189.jpg"
+  },
+  {
+   "f": "nw-024",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-190.jpg"
+  },
+  {
+   "f": "nw-025",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-191.jpg"
+  },
+  {
+   "f": "nw-026",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-42.jpg"
+  },
+  {
+   "f": "nw-027",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-43.jpg"
+  },
+  {
+   "f": "nw-028",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-45.jpg"
+  },
+  {
+   "f": "nw-029",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-97.jpg"
+  },
+  {
+   "f": "nw-030",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Alke_juni_2023-98.jpg"
+  },
+  {
+   "f": "nw-031",
+   "w": 1502,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Allineo detail, greep, Alke.jpg"
+  },
+  {
+   "f": "nw-032",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Badkamer AI bewerkt donker hout.png"
+  },
+  {
+   "f": "nw-033",
+   "w": 2000,
+   "h": 1453,
+   "s": 800,
+   "src": "exgra info/Badkamer Alke, bruine tinten, licht interieur.jpg"
+  },
+  {
+   "f": "nw-034",
+   "w": 1086,
+   "h": 1448,
+   "s": 800,
+   "src": "exgra info/Balance grijze achtewand, donker meubel, Alke.png"
+  },
+  {
+   "f": "nw-035",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balance, ,betonlook, Alke, modern badkamer meubel.jpg"
+  },
+  {
+   "f": "nw-036",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balance, Geel, zwart meubel, Alke.jpg"
+  },
+  {
+   "f": "nw-037",
+   "w": 1331,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balance, lang meubel; Alkde ùoder, marmer look blad.jpg"
+  },
+  {
+   "f": "nw-038",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balance, stadszicht, Moderne, badkamermeubel, ALke, Design.jpg"
+  },
+  {
+   "f": "nw-039",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balance; licht kleur meubel; badkamer; Alke, modern.jpg"
+  },
+  {
+   "f": "nw-040",
+   "w": 2000,
+   "h": 1521,
+   "s": 800,
+   "src": "exgra info/Balance; lichte kleuren, Alke, bruinn fornt , spiegelkast.jpg"
+  },
+  {
+   "f": "nw-041",
+   "w": 1570,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Balanve, binnenzijden spiegelkast + stekker.jpg"
+  },
+  {
+   "f": "nw-042",
+   "w": 1181,
+   "h": 767,
+   "s": 800,
+   "src": "exgra info/Black Oak .jpg"
+  },
+  {
+   "f": "nw-043",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Contour - Black Oak.jpg"
+  },
+  {
+   "f": "nw-044",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Contour - Cocoa Timber.jpg"
+  },
+  {
+   "f": "nw-045",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Contour - Gladstone.jpg"
+  },
+  {
+   "f": "nw-046",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Contour - Ombra.jpg"
+  },
+  {
+   "f": "nw-047",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Contour 3 Oragne achtergrond.jpg"
+  },
+  {
+   "f": "nw-048",
+   "w": 1579,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Contour enkel wasmeubel, hout Alke.jpg"
+  },
+  {
+   "f": "nw-049",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Contour, Bruin badkamermebel, modern, Alke.jpg"
+  },
+  {
+   "f": "nw-050",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-103.jpg"
+  },
+  {
+   "f": "nw-051",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-109.jpg"
+  },
+  {
+   "f": "nw-052",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-111.jpg"
+  },
+  {
+   "f": "nw-053",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-117.jpg"
+  },
+  {
+   "f": "nw-054",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-122.jpg"
+  },
+  {
+   "f": "nw-055",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-21.jpg"
+  },
+  {
+   "f": "nw-056",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-28.jpg"
+  },
+  {
+   "f": "nw-057",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-34.jpg"
+  },
+  {
+   "f": "nw-058",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-39.jpg"
+  },
+  {
+   "f": "nw-059",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-40.jpg"
+  },
+  {
+   "f": "nw-060",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-42.jpg"
+  },
+  {
+   "f": "nw-061",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-44.jpg"
+  },
+  {
+   "f": "nw-062",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-50.jpg"
+  },
+  {
+   "f": "nw-063",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-80.jpg"
+  },
+  {
+   "f": "nw-064",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-97.jpg"
+  },
+  {
+   "f": "nw-065",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Dekeyzer_15_06_26-99.jpg"
+  },
+  {
+   "f": "nw-066",
+   "w": 2000,
+   "h": 1727,
+   "s": 800,
+   "src": "exgra info/EikGrigio.jpg"
+  },
+  {
+   "f": "nw-067",
+   "w": 2000,
+   "h": 1408,
+   "s": 800,
+   "src": "exgra info/EikOmbra.jpg"
+  },
+  {
+   "f": "nw-068",
+   "w": 2000,
+   "h": 1521,
+   "s": 800,
+   "src": "exgra info/EikPAtinaWit.jpg"
+  },
+  {
+   "f": "nw-069",
+   "w": 2000,
+   "h": 1436,
+   "s": 800,
+   "src": "exgra info/Eik_Halifax_Tabak.jpg"
+  },
+  {
+   "f": "nw-070",
+   "w": 1181,
+   "h": 687,
+   "s": 800,
+   "src": "exgra info/Eik_Halifax_Wit.jpg"
+  },
+  {
+   "f": "nw-071",
+   "w": 1181,
+   "h": 687,
+   "s": 800,
+   "src": "exgra info/Eik_Sherman.jpg"
+  },
+  {
+   "f": "nw-072",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Flush  zwart .jpg"
+  },
+  {
+   "f": "nw-073",
+   "w": 1601,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Hover met boord, roze, Alke , Badkamermeubel.jpg"
+  },
+  {
+   "f": "nw-074",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Hover nieuw beeld, Alke, zwart badkamermeubel, modern.jpg"
+  },
+  {
+   "f": "nw-075",
+   "w": 1023,
+   "h": 1537,
+   "s": 800,
+   "src": "exgra info/Hover, Detail foto USB stekker, Roze badkamermeubel Alke.jpg"
+  },
+  {
+   "f": "nw-076",
+   "w": 1601,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Incastro Beige, badkamer modern warmn Alke, Badkamermeubel.jpg"
+  },
+  {
+   "f": "nw-077",
+   "w": 1601,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Incastro, Alke, BAdkamer, spiegel en meubel,.jpg"
+  },
+  {
+   "f": "nw-078",
+   "w": 1181,
+   "h": 548,
+   "s": 800,
+   "src": "exgra info/K97_Eik Casella natuur.jpeg"
+  },
+  {
+   "f": "nw-079",
+   "w": 1181,
+   "h": 548,
+   "s": 800,
+   "src": "exgra info/K99_Eik Casella bruin.jpeg"
+  },
+  {
+   "f": "nw-080",
+   "w": 2000,
+   "h": 1600,
+   "s": 800,
+   "src": "exgra info/KLeurenwaaier 1.jpg"
+  },
+  {
+   "f": "nw-081",
+   "w": 1331,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/New fluch pure zwart  lijnen, Alke.jpg"
+  },
+  {
+   "f": "nw-082",
+   "w": 1086,
+   "h": 1448,
+   "s": 800,
+   "src": "exgra info/New fluch zwart + verlichting spiegel, alke.jpg"
+  },
+  {
+   "f": "nw-083",
+   "w": 1086,
+   "h": 1448,
+   "s": 800,
+   "src": "exgra info/New fluch zwart - zlam roze, Alke.jpg"
+  },
+  {
+   "f": "nw-084",
+   "w": 1331,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/New flush pure.jpg"
+  },
+  {
+   "f": "nw-085",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/ONDA Wit badkamermeubel, Alke, contracts moderne badkamer .jpg"
+  },
+  {
+   "f": "nw-086",
+   "w": 1669,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Onda Detail hoek.jpg"
+  },
+  {
+   "f": "nw-087",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Onda GRIP Handvat Wit; Alke badkamermeubel detail.jpg"
+  },
+  {
+   "f": "nw-088",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Onda Grip, GROOT 1 spiegel, ovaal, badkamermeubel ; Alke.jpg"
+  },
+  {
+   "f": "nw-089",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Onda grip; modern badkamermeubel, verlichte spiegel, scandinavisch, Alke.jpg"
+  },
+  {
+   "f": "nw-090",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Onda, afgeronde hoeken, groen, badkamermeubel, Alke.jpg"
+  },
+  {
+   "f": "nw-091",
+   "w": 949,
+   "h": 1657,
+   "s": 800,
+   "src": "exgra info/Onda, scandinafisch badkamermeubel,, Alke modern.jpg"
+  },
+  {
+   "f": "nw-092",
+   "w": 2000,
+   "h": 1334,
+   "s": 800,
+   "src": "exgra info/PIure Grip; dubbel badkamermeubel, groene achtergrond, donkere fronten + greep , 2 organische spiegels Alke,   .jpg"
+  },
+  {
+   "f": "nw-093",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/PURE GRIP, Alke , badkamermeubel, modern, spiegel.jpg"
+  },
+  {
+   "f": "nw-094",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Pagina 87 linksboven.jpg"
+  },
+  {
+   "f": "nw-095",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Pagina 87 linksonder.jpg"
+  },
+  {
+   "f": "nw-096",
+   "w": 1502,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Pagina 88 onder de tekst.jpg"
+  },
+  {
+   "f": "nw-097",
+   "w": 2000,
+   "h": 1502,
+   "s": 800,
+   "src": "exgra info/Pagina 89 bovenaan opties play-it.jpg"
+  },
+  {
+   "f": "nw-098",
+   "w": 2000,
+   "h": 1502,
+   "s": 800,
+   "src": "exgra info/Pagina 89 onderaan opties desigenrs collection.jpg"
+  },
+  {
+   "f": "nw-099",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Paly Correzct en bewerkt, Badkamermeubel wit, ALKE; Modern.jpg"
+  },
+  {
+   "f": "nw-100",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Play 2 .jpg"
+  },
+  {
+   "f": "nw-101",
+   "w": 1402,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Pure , 2 lade kasten, Groene achtergrond Badkamermeubel, ALKE met verlichting.jpg"
+  },
+  {
+   "f": "nw-102",
+   "w": 1402,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Pure , 2 lade kasten, Groene achtergrond Badkamermeubel, ALKE.jpg"
+  },
+  {
+   "f": "nw-103",
+   "w": 2000,
+   "h": 1334,
+   "s": 800,
+   "src": "exgra info/Pure Grip, Zeezicht, Alke , Badkamermeubel en kolomkast.jpg"
+  },
+  {
+   "f": "nw-104",
+   "w": 2000,
+   "h": 1331,
+   "s": 800,
+   "src": "exgra info/Pure grip wastafel, Alke.jpg"
+  },
+  {
+   "f": "nw-105",
+   "w": 1146,
+   "h": 1373,
+   "s": 800,
+   "src": "exgra info/Puregrip, 2 fronten, 2 lades.jpg"
+  },
+  {
+   "f": "nw-106",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Quadro groene marmer badkamermeubel, Alke.jpg"
+  },
+  {
+   "f": "nw-107",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Quadro neiuw groene badkamer; Alke, moden, design, op maat.jpg"
+  },
+  {
+   "f": "nw-108",
+   "w": 1500,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Quadro, alke, grijs badkamermeubel, modern .jpg"
+  },
+  {
+   "f": "nw-109",
+   "w": 1333,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Quadro; Licht badkamermeubel, Alke, modern, Hout.jpg"
+  },
+  {
+   "f": "nw-110",
+   "w": 2000,
+   "h": 1500,
+   "s": 800,
+   "src": "exgra info/SQUARE Licht, badkamer meubel, modern, alke.jpg"
+  },
+  {
+   "f": "nw-111",
+   "w": 1331,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Scandinavisceg badkamer, Alke, Wit  + bad en douche.jpg"
+  },
+  {
+   "f": "nw-112",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Scandinavische badkamer pure, alke.jpg"
+  },
+  {
+   "f": "nw-113",
+   "w": 1360,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Speigelkasten sfeerbeeld.jpg"
+  },
+  {
+   "f": "nw-114",
+   "w": 1023,
+   "h": 1537,
+   "s": 800,
+   "src": "exgra info/Speigelpaneel def blauwe achtergr, ALKE.jpg"
+  },
+  {
+   "f": "nw-115",
+   "w": 2000,
+   "h": 1333,
+   "s": 800,
+   "src": "exgra info/Spiegel warm en Koud..jpg"
+  },
+  {
+   "f": "nw-116",
+   "w": 2000,
+   "h": 1334,
+   "s": 800,
+   "src": "exgra info/Square designerkast; Alke, Badkamermeubel, verlichte spiegels.jpg"
+  },
+  {
+   "f": "nw-117",
+   "w": 1023,
+   "h": 1537,
+   "s": 800,
+   "src": "exgra info/Square slaapkamermeubel ALKE.png"
+  },
+  {
+   "f": "nw-118",
+   "w": 1307,
+   "h": 1203,
+   "s": 800,
+   "src": "exgra info/Square, lichte badkamer witte tegels, groen meubel, Alke.jpg"
+  },
+  {
+   "f": "nw-119",
+   "w": 1080,
+   "h": 1456,
+   "s": 800,
+   "src": "exgra info/Stoel Badkamer cataloog Alke.png"
+  },
+  {
+   "f": "nw-120",
+   "w": 1738,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Terracotta Badkamer, Alke.jpg"
+  },
+  {
+   "f": "nw-121",
+   "w": 1332,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Terractata groene badkamer, alke + bad.jpg"
+  },
+  {
+   "f": "nw-122",
+   "w": 1023,
+   "h": 1537,
+   "s": 800,
+   "src": "exgra info/WC MEubel; alke + spiegel pag 85.jpg"
+  },
+  {
+   "f": "nw-123",
+   "w": 1959,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/WC ROL DEF donker bewerkt.jpg"
+  },
+  {
+   "f": "nw-124",
+   "w": 1177,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/WC ROL DEF.jpg"
+  },
+  {
+   "f": "nw-125",
+   "w": 2000,
+   "h": 1402,
+   "s": 800,
+   "src": "exgra info/Walnoot.jpg"
+  },
+  {
+   "f": "nw-126",
+   "w": 1297,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Warme badkamerkast en warm bruin interieur Alke.jpg"
+  },
+  {
+   "f": "nw-127",
+   "w": 1341,
+   "h": 2000,
+   "s": 800,
+   "src": "exgra info/Zalmroze badkamer 2026.jpg"
+  }
+ ]
+}

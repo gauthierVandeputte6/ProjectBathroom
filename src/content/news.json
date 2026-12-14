@@ -1,0 +1,54 @@
+{
+  "title": "Nieuws",
+  "photo": "nw-110",
+  "description": "Nieuws van Alke badmeubelen.",
+  "items": [
+    {
+      "id": "trots",
+      "date": "2024-06-07",
+      "title": "Alke, daar zijn we trots op",
+      "photo": "nw-088",
+      "paras": [
+        "Onze professionele klanten kregen een exclusief bezoek: van idee en prototype, langs het geautomatiseerde machinepark, tot in de vernieuwde, ruime showroom.",
+        "Ook langskomen? Contacteer Jan Vuylsteke, Account Manager Vlaanderen, via 0488 90 10 80 of jan@alke.be."
+      ]
+    },
+    {
+      "id": "s11",
+      "date": "2021-12-08",
+      "title": "Nieuw: het Alke S11 solid surface tablet",
+      "photo": "nw-089",
+      "paras": [
+        "Het S11-tablet in solid surface is te bewonderen bij dealer Karel Willems in Tessenderlo."
+      ]
+    },
+    {
+      "id": "kleuren-2021",
+      "date": "2021-02-25",
+      "title": "Kleuren voor 2021",
+      "photo": "nw-090",
+      "paras": [
+        "Nieuw in het gamma: Eik Halifax in tabak en wit, Walnoot, Eik Sherman en Angora grijs."
+      ]
+    },
+    {
+      "id": "waregem",
+      "date": "2019-06-12",
+      "title": "Nieuwe showroom Interieur Dekeyzer in Waregem",
+      "photo": "nw-091",
+      "paras": [
+        "Op 6 juni opende Interieur Dekeyzer zijn nieuwe showroom aan de Stationsstraat 40 in 8790 Waregem. Ook Quadro staat er opgesteld."
+      ]
+    },
+    {
+      "id": "trends",
+      "date": "2019-03-27",
+      "title": "Koen De Keyzer in Trends",
+      "photo": "",
+      "paras": [
+        "„Wat ons onderscheidt? Finesse, comfort, esthetiek. Dat zit ons in de genen.”",
+        "Koen leidt samen met tweelingbroer Hans en broer Bart Group De Keyzer in Menen, een familiebedrijf van de tweede generatie. De fabriek combineert verregaande automatisering met arbeidsintensief maatwerk en werd geselecteerd als Fabriek van de Toekomst."
+      ]
+    }
+  ]
+}

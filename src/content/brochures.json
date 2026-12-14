@@ -1,0 +1,39 @@
+{
+  "title": "Brochures",
+  "text": "Neem rustig de tijd om te bladeren. Wat u aanspreekt, neemt u mee naar ons gesprek.",
+  "photo": "nw-092",
+  "description": "Download de brochures en de montagehandleiding van Alke.",
+  "items": [
+    {
+      "title": "Inspiratiegids 2026-2027",
+      "text": "Onze designcatalogus.",
+      "link": "doc:catalog",
+      "photo": "nw-102"
+    },
+    {
+      "title": "Play-it 2026-2027",
+      "text": "Combineren naar uw budget.",
+      "link": "doc:playit",
+      "photo": "nw-106"
+    },
+    {
+      "title": "Kleuren 2026-2027",
+      "text": "Het volledige kleurenpalet.",
+      "link": "doc:colors",
+      "photo": "nw-108"
+    }
+  ],
+  "extra_title": "Handleidingen en archief",
+  "extra": [
+    {
+      "label": "Montagehandleiding",
+      "url": "doc:assembly"
+    },
+    {
+      "label": "Inspiratieboek 2021-2022 (archief)",
+      "url": "https://storage.shuttle.be/alke/pdf/Inspiratieboek_2021-22_Alke_NL.pdf"
+    }
+  ],
+  "photo_left": "nw-005",
+  "photo_right": "nw-006"
+}

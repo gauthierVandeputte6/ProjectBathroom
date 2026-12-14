@@ -1,0 +1,26 @@
+{
+  "phone": "+32 56 52 13 50",
+  "fax": "+32 56 52 13 51",
+  "email": "info@alke.be",
+  "email_quote": "offerte@alke.be",
+  "email_service": "service@alke.be",
+  "address": [
+    "Industrielaan 55",
+    "Industriezone Grensland Zone A2",
+    "8930 Menen"
+  ],
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=Industrielaan+55+8930+Menen",
+  "facebook": "https://www.facebook.com/alkebathfurniture/",
+  "instagram": "https://www.instagram.com/alke_bathroom_furniture/",
+  "sister_url": "https://dekeyzer.be",
+  "fr_url": "https://www.alke.be/fr",
+  "login_url": "https://www.alke.be/nl/dealers",
+  "form_endpoint": "",
+  "footer_text": "Badmeubelen, ontworpen en gemaakt in Menen. Alke is een merk van Group De Keyzer.",
+  "cta": {
+    "title": "Maak een afspraak bij één van onze dealers",
+    "text": "Voel de materialen, open de lades en vertel ons over uw badkamer. Een bezoek aan onze toonzaal in Menen is op afspraak, zodat wij de tijd kunnen nemen voor uw project.",
+    "photo": "nw-040",
+    "alt": "Alke badmeubel in een sfeervolle badkamer"
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "title": "Alke badmeubelen — van badkamerdroom tot droombadkamer",
+  "description": "Alke maakt badmeubelen op maat in Menen. Ontdek de collecties Quadro, Square, Designers en Play-it.",
+  "hero": {
+    "photo": "nw-112",
+    "alt": "Badkamermeubel van Alke in een warme, ruime badkamer",
+    "title": "Een plek om thuis te komen.",
+    "text": "De badkamer is het begin en het einde van elke dag. Maak er een ruimte van die helemaal bij jou past."
+  },
+  "intro": {
+    "title": "Waar begint jouw badkamer?",
+    "paras": [
+      "Een badkamer is de plek waar uw dag begint en eindigt. Daarom vertrekken wij niet van een vast blok, maar van uw ruimte, uw gewoontes en uw smaak. Samen met uw Alke-dealer stelt u een meubel samen dat past, tot op de millimeter.",
+      "In Menen ontwerpen, produceren en werken onze eigen mensen elk meubel af. Al meer dan vijftig jaar, en met dezelfde zorg als bij ons zustermerk in keuken en interieur, Dekeyzer."
+    ],
+    "button": {
+      "label": "Ons verhaal",
+      "link": "over-alke.html"
+    },
+    "photo_left": "nw-037",
+    "photo_right": "nw-038",
+    "label": "Alke badmeubelen"
+  },
+  "collections_label": "Collecties",
+  "collections": [
+    {
+      "collection": "quadro",
+      "photo": "nw-075"
+    },
+    {
+      "collection": "square",
+      "photo": "nw-076"
+    },
+    {
+      "collection": "play-it",
+      "photo": "nw-077"
+    }
+  ],
+  "showcase": {
+    "title": "Designers collection",
+    "paras": [
+      "Samen met toonaangevende ontwerpers zoeken wij de grens op van wat een badmeubel kan zijn. Uitgesproken vormen, rijke materialen en details die u pas na een tijd ontdekt.",
+      "Wat hier ontstaat, vindt zijn weg naar al ons maatwerk."
+    ],
+    "button": {
+      "label": "Bekijk de collectie",
+      "link": "collectie-designers.html"
+    },
+    "photos": [
+      {
+        "photo": "nw-081",
+        "alt": "Balance uit de Designers collection"
+      },
+      {
+        "photo": "nw-082",
+        "alt": "Detail van de Square Designers collection"
+      },
+      {
+        "photo": "nw-083",
+        "alt": "Onda wastafelmeubel met marmer"
+      },
+      {
+        "photo": "nw-084",
+        "alt": "Contour badmeubel"
+      }
+    ]
+  },
+  "materials": {
+    "title": "Eén visie, één materiaalverhaal",
+    "text": "Hout, steen en solid surface, zorgvuldig gekozen om samen mooi te blijven. Niet alleen vandaag, maar ook binnen twintig jaar.",
+    "blocks": [
+      {
+        "title": "Fronten en kasten",
+        "text": "Warme houtstructuren en matte kleuren. Al ons hout is PEFC-gecertificeerd en elk meubel wordt beschermd door ons gepatenteerde Water Resistant System.",
+        "photo": "nw-010",
+        "alt": "Eiken latten op een Alke badmeubel",
+        "button": {
+          "label": "Kleurenpalet",
+          "link": "doc:colors"
+        }
+      },
+      {
+        "title": "Wastafelbladen",
+        "text": "Mineraalmarmer, keramiek, Belgische blauwe steen, solid surface of top solid. Elk blad heeft zijn eigen karakter; wij helpen u kiezen.",
+        "photo": "nw-011",
+        "alt": "Detail van een wastafelblad",
+        "button": {
+          "label": "Ontdek de materialen",
+          "link": "wastafelbladen.html"
+        }
+      }
+    ]
+  },
+  "steps": {
+    "title": "Van gesprek tot badkamer",
+    "photo": "nw-103",
+    "items": [
+      {
+        "title": "Kennismaken",
+        "text": "U vertelt hoe u leeft, in onze showroom of bij een Alke-dealer in uw buurt."
+      },
+      {
+        "title": "Ontwerpen",
+        "text": "Maten, materialen en indeling komen samen in een voorstel dat bij uw ruimte past."
+      },
+      {
+        "title": "Maken",
+        "text": "Uw meubel wordt in ons atelier in Menen geproduceerd en afgewerkt."
+      },
+      {
+        "title": "Genieten",
+        "text": "Uw installateur of dealer plaatst alles. U geniet er jarenlang van."
+      }
+    ]
+  },
+  "craft": {
+    "label": "Vakmanschap",
+    "title": "Waar machines stoppen, nemen ervaren handen het over",
+    "paras": [
+      "Een modern, geautomatiseerd machinepark zorgt voor precisie. Het schuren, controleren en afwerken blijft mensenwerk. Zo krijgt elk meubel de aandacht die het verdient."
+    ],
+    "button": {
+      "label": "Over Alke",
+      "link": "over-alke.html"
+    },
+    "photo": "nw-107",
+    "alt": "Koen, Hans en Bart De Keyzer"
+  },
+  "facts": [
+    {
+      "number": "50+",
+      "label": "jaar badmeubelen"
+    },
+    {
+      "number": "60",
+      "label": "medewerkers"
+    },
+    {
+      "number": "3 ha",
+      "label": "eigen productie"
+    },
+    {
+      "number": "PEFC",
+      "label": "gecertificeerd hout"
+    }
+  ],
+  "more": {
+    "title": "Compleet tot in het detail",
+    "cards": [
+      {
+        "link": "spiegels.html",
+        "photo": "nw-094",
+        "title": "Spiegelkasten en spiegels",
+        "text": "Licht en bergruimte op ooghoogte."
+      },
+      {
+        "link": "extra-comfort.html",
+        "photo": "nw-015",
+        "title": "Extra comfort",
+        "text": "Soft-close lades, stopcontacten en sfeerlicht."
+      },
+      {
+        "link": "brochures.html",
+        "photo": "nw-085",
+        "title": "Brochures",
+        "text": "Blader rustig door onze collecties."
+      }
+    ]
+  }
+}

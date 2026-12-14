@@ -1,0 +1,203 @@
+{
+  "title": "Extra comfort",
+  "text": "Het zijn de kleine dingen die u elke dag voelt.",
+  "photo": "nw-017",
+  "description": "Soft-close lades, verlichting, stopcontacten en bijpassende kasten van Alke.",
+  "label": "Standaard",
+  "standard": [
+    {
+      "title": "Soft-close lades",
+      "text": "Massief houten indeling, vederlicht en volledig uittrekbaar, geruisloos en belastbaar tot 40 kg.",
+      "photo": "nw-018"
+    },
+    {
+      "title": "Combibox",
+      "text": "Stopcontact met dubbele USB, standaard in onze spiegelkasten.",
+      "photo": "nw-096"
+    },
+    {
+      "title": "Aquastop",
+      "text": "Een tweecomponenten PU-lijm die bestand is tegen warmte en water.",
+      "photo": "nw-013"
+    },
+    {
+      "title": "Ledluifel",
+      "text": "Zuinige verlichting met een hoge lichtopbrengst over de volledige breedte.",
+      "photo": "nw-008"
+    },
+    {
+      "title": "Luxe spiegelkast",
+      "text": "Dubbele spiegeldeuren, twee glazen leggers per deur, bewegingsschakelaar en geruisloos gedempte scharnieren.",
+      "photo": "nw-009"
+    }
+  ],
+  "options_title": "Opties",
+  "options_text": "Maak uw meubel nog meer van u.",
+  "options": [
+    "Massief houten lade-indeling",
+    "Extra stopcontact",
+    "Sfeerverlichting onder of in de spiegelkast",
+    "LED in de greeplijsten",
+    "LED-verlichting onder spiegel of hangkast",
+    "Extra lades",
+    "Extra binnenlades in de onderkast",
+    "Ingebouwde wasmand",
+    "Handdoekenrek",
+    "Combibox met stopcontact en USB-A- en USB-C-laadpoort",
+    "Aanvullende ladeverdelers"
+  ],
+  "options_photos": [
+    "nw-017",
+    "nw-015",
+    "nw-031",
+    "nw-050",
+    "nw-051",
+    "nw-054",
+    "nw-055",
+    "nw-056",
+    "nw-057",
+    "nw-058"
+  ],
+  "sizes_title": "Kasten en afmetingen",
+  "sizes": [
+    {
+      "id": "hoge-kasten",
+      "title": "Hoge kasten (Quadro en Square)",
+      "note": "Maten in mm. Op aanvraag ook op maat.",
+      "rows": [
+        {
+          "type": "Hoge kast, 2 deuren",
+          "height": "1680",
+          "depth": "–",
+          "width": "350 / 400"
+        },
+        {
+          "type": "Hoge kast, 2 deuren + 1 binnenlade",
+          "height": "1680",
+          "depth": "–",
+          "width": "350 / 400"
+        },
+        {
+          "type": "Hoge kast, 4 deuren",
+          "height": "1680",
+          "depth": "–",
+          "width": "700 / 800"
+        },
+        {
+          "type": "Hoge kast, 4 deuren + 2 binnenlades",
+          "height": "1680",
+          "depth": "–",
+          "width": "700 / 800"
+        },
+        {
+          "type": "Hoge kast, 2 deuren + 2 lades",
+          "height": "1680",
+          "depth": "–",
+          "width": "700 / 800"
+        }
+      ]
+    },
+    {
+      "id": "open-kasten",
+      "title": "Open kasten",
+      "note": "Maten in mm. Op aanvraag ook op maat.",
+      "rows": [
+        {
+          "type": "Open hoge kast, 5 leggers",
+          "height": "1680",
+          "depth": "165 / 350",
+          "width": "300 / 350 / 400"
+        },
+        {
+          "type": "Open halfhoge kast, 3 leggers",
+          "height": "980",
+          "depth": "–",
+          "width": "350 / 400"
+        },
+        {
+          "type": "Open hangkast, 1 legger",
+          "height": "560",
+          "depth": "165",
+          "width": "300 – 500"
+        },
+        {
+          "type": "Open onderkast, 1 legger",
+          "height": "560",
+          "depth": "Quadro 515 / Square 427",
+          "width": "300 / 350 / 400"
+        },
+        {
+          "type": "Open onderkast, 1 legger (laag)",
+          "height": "Quadro 427 / Square 399",
+          "depth": "Quadro 515 / Square 427",
+          "width": "300 / 350 / 400"
+        },
+        {
+          "type": "Open onderkast",
+          "height": "Quadro 295 / Square 267",
+          "depth": "Quadro 515 / Square 427",
+          "width": "300 – 1200"
+        }
+      ]
+    },
+    {
+      "id": "hangkasten",
+      "title": "Hangkasten, opzetkasten en tablet",
+      "note": "Maten in mm. Op aanvraag ook op maat.",
+      "rows": [
+        {
+          "type": "Hangkast, 1 deur",
+          "height": "560",
+          "depth": "185",
+          "width": "400 – 500"
+        },
+        {
+          "type": "Hangkast, 2 deuren",
+          "height": "560",
+          "depth": "185",
+          "width": "800 / 1000"
+        },
+        {
+          "type": "Opzetkast, 1 deur",
+          "height": "1108",
+          "depth": "185",
+          "width": "400 – 500"
+        },
+        {
+          "type": "Opzetkast, 2 deuren",
+          "height": "1108",
+          "depth": "185",
+          "width": "600 – 1000"
+        },
+        {
+          "type": "Zwevend tablet in kunststof",
+          "height": "–",
+          "depth": "165",
+          "width": "350 – 2400"
+        }
+      ]
+    },
+    {
+      "id": "play-it-kasten",
+      "title": "Play-it kasten",
+      "note": "Met greep (Play) of greeploos (Square en Quadro). Maten in mm.",
+      "rows": [
+        {
+          "type": "Halfhoge kast, 1 deur",
+          "height": "998",
+          "depth": "370",
+          "width": "350"
+        },
+        {
+          "type": "Hoge kast, 2 deuren",
+          "height": "1680",
+          "depth": "370",
+          "width": "350"
+        }
+      ]
+    }
+  ],
+  "drawings_title": "Maattekeningen",
+  "drawings_note": "Klik op een tekening om ze te vergroten.",
+  "drawings": []
+}

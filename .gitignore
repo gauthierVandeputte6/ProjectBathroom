@@ -1,0 +1,29 @@
+# Groot bronmateriaal, niet nodig om de website te draaien.
+# De PDF's die de website zelf gebruikt staan in site/assets/docs/ en gaan wel mee.
+/brochures/
+/exgra info/
+
+# Zware ontwerpbestanden, waar ze ook staan
+*.psd
+*.tif
+*.tiff
+*.zip
+
+# Lokale reservekopieën van het beheerpaneel
+/backups/
+
+# React-versie: geïnstalleerde pakketten en bouwresultaat
+/react/node_modules/
+/react/dist/
+/react/.build/
+
+# Tijdelijke bestanden
+__pycache__/
+*.pyc
+*.tmp
+
+# Systeem en editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

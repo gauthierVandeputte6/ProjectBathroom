@@ -1,0 +1,12 @@
+{
+  "dealers": {
+    "title": "Vind een dealer",
+    "text": "Uw Alke-dealer luistert, meet op, maakt een voorstel op maat en zorgt voor een zorgeloze plaatsing.",
+    "photo": "nw-093"
+  },
+  "not_found": {
+    "title": "Pagina niet gevonden",
+    "text": "Deze pagina bestaat niet (meer).",
+    "photo": "nw-099"
+  }
+}

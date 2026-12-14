@@ -1,0 +1,133 @@
+{
+  "title": "Collecties",
+  "text": "Vier collecties, eindeloos veel combinaties. Elk meubel wordt samengesteld rond uw badkamer.",
+  "photo": "nw-007",
+  "description": "De badmeubelcollecties van Alke: Quadro, Square, Designers collection en Play-it.",
+  "items": [
+    {
+      "slug": "quadro",
+      "name": "Quadro",
+      "line": "Mooi en compact. Eenvoud siert.",
+      "title": "Eenvoud siert",
+      "text": [
+        "Het strakke lijnenspel van Quadro, met vlakke fronten, brengt rust in uw badkamer. De onderkasten zijn 54 cm diep en bieden verrassend veel opbergcomfort.",
+        "Kies uw wastafel in mineraalmarmer of keramiek, of combineer met opbouwwaskommen en een zwart open kader in metaal."
+      ],
+      "photo": "nw-032",
+      "photos": [
+        "nw-005",
+        "nw-006",
+        "nw-034",
+        "nw-035",
+        "nw-037",
+        "nw-038",
+        "nw-106",
+        "nw-108",
+        "nw-109"
+      ]
+    },
+    {
+      "slug": "square",
+      "name": "Square",
+      "line": "Strakke elegantie, klare lijnen, pure volumes.",
+      "title": "Klare lijnen, pure volumes",
+      "text": [
+        "Square is een eigentijds, strak design: pure elegantie met een mooi ritme door de horizontale opbouw van de meubelen.",
+        "Met een diepte van slechts 46 cm biedt Square tal van oplossingen voor een heel slanke opstelling, ook in een kleinere badkamer."
+      ],
+      "photo": "nw-033",
+      "photos": [
+        "nw-047",
+        "nw-049",
+        "nw-072",
+        "nw-073",
+        "nw-074",
+        "nw-075",
+        "nw-076",
+        "nw-117",
+        "nw-107"
+      ]
+    },
+    {
+      "slug": "designers",
+      "name": "Designers collection",
+      "line": "De moeder van alle maatwerk.",
+      "title": "Uw badkamer volledig op maat",
+      "text": [
+        "De Designers collection benut elke plek in uw badkamer: een extra kast, een tweede waskom, een commode of een dressoir als verlengstuk van de standaardreeksen.",
+        "U kiest en combineert in alle vrijheid, samen met uw Alke-dealer."
+      ],
+      "photo": "nw-092",
+      "photos": [
+        "nw-077",
+        "nw-081",
+        "nw-082",
+        "nw-092",
+        "nw-083",
+        "nw-084",
+        "nw-085"
+      ],
+      "stats": [
+        {
+          "number": "14",
+          "label": "modellen"
+        },
+        {
+          "number": "24",
+          "label": "kleuren"
+        },
+        {
+          "number": "04",
+          "label": "gamma's"
+        }
+      ]
+    },
+    {
+      "slug": "play-it",
+      "name": "Play-it",
+      "line": "Een passende meubelcombinatie voor elk budget.",
+      "title": "Tijdloos design, betaalbaar",
+      "text": [
+        "Play-it brengt een tijdloos design binnen bereik. Van warm eikenhout tot zachte, afgeronde lijnen: u vindt een combinatie die past bij uw ruimte, uw smaak en uw budget.",
+        "Ook binnen Play-it kunt u rekenen op de materialen en het vakmanschap van ons eigen atelier."
+      ],
+      "photo": "nw-100",
+      "photos": [
+        "nw-088",
+        "nw-089",
+        "nw-090",
+        "nw-091",
+        "nw-093",
+        "nw-101",
+        "nw-102",
+        "nw-106",
+        "nw-108",
+        "nw-109",
+        "nw-111",
+        "nw-113",
+        "nw-117",
+        "nw-120",
+        "nw-121",
+        "nw-122",
+        "nw-094",
+        "nw-095",
+        "nw-099",
+        "nw-100"
+      ],
+      "stats": [
+        {
+          "number": "26",
+          "label": "modellen"
+        },
+        {
+          "number": "24",
+          "label": "kleuren"
+        },
+        {
+          "number": "10",
+          "label": "gamma's"
+        }
+      ]
+    }
+  ]
+}

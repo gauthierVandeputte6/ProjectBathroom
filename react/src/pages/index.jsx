@@ -4,6 +4,7 @@ import { contact } from './contact.jsx';
 import { colours, comfort, tops } from './guides.jsx';
 import { home } from './home.jsx';
 import { about, brochures, dealers, news, notFound, privacy } from './info.jsx';
+import { password, portal, register } from './portal.jsx';
 import { mirrors, models } from './products.jsx';
 
 const NAME = /^[a-z0-9][a-z0-9-]*\.html$/;
@@ -24,6 +25,9 @@ export function buildPages() {
     dealers(),
     contact(),
     privacy(),
+    portal(),
+    password(),
+    register(),
     notFound(),
   ];
 

@@ -3,11 +3,13 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createApp } from '../server/app.js';
+import { config } from '../server/config.js';
+import { schedule } from '../server/import.js';
 
 const ROOT = path.resolve(fileURLToPath(new URL('../..', import.meta.url)));
 const CONTENT = path.join(ROOT, 'src', 'content');
 const IMAGES = path.join(ROOT, 'src', 'images.json');
-const DEALERS = path.join(ROOT, 'site', 'assets', 'js', 'dealers.js');
 export const ASSETS = path.join(ROOT, 'site', 'assets');
 
 const TYPES = {
@@ -31,19 +33,19 @@ function siteData() {
   return { content, images };
 }
 
-// Zelfde manier van lezen als read_dealers() in admin/server.py.
-function dealers() {
-  const text = fs.readFileSync(DEALERS, 'utf8');
-  return text.split('window.DEALERS=[')[1].split('\n')
-    .map(line => line.trim().replace(/,$/, ''))
-    .filter(line => line.startsWith('{'))
-    .map(line => JSON.parse(line));
+// Dezelfde API als in productie, ook tijdens "dev" en "preview".
+function portal(server, port) {
+  const settings = config(process.env, `http://localhost:${port}`);
+  const log = message => server.config.logger.info(message instanceof Error ? message.stack : String(message));
+  const app = createApp(settings, log);
+  server.middlewares.use(app.handle);
+  const timer = schedule(settings, app.store, log);
+  server.httpServer?.once('close', () => clearInterval(timer));
 }
 
 export default function plugin() {
   const modules = {
     'virtual:site-data': siteData,
-    'virtual:dealers': dealers,
   };
   return {
     name: 'alke-site-data',
@@ -56,16 +58,17 @@ export default function plugin() {
     },
     configureServer(server) {
       // De inhoud herladen zodra het beheerpaneel iets opslaat.
-      server.watcher.add([CONTENT, IMAGES, DEALERS]);
+      server.watcher.add([CONTENT, IMAGES]);
       server.watcher.on('change', file => {
         const changed = path.resolve(file);
-        if (changed !== IMAGES && changed !== DEALERS && !changed.startsWith(CONTENT + path.sep)) return;
+        if (changed !== IMAGES && !changed.startsWith(CONTENT + path.sep)) return;
         for (const id of Object.keys(modules)) {
           const mod = server.moduleGraph.getModuleById('\0' + id);
           if (mod) server.moduleGraph.invalidateModule(mod);
         }
         server.ws.send({ type: 'full-reload' });
       });
+      portal(server, server.config.server.port || 5173);
       // /assets/... rechtstreeks uit de bestaande site.
       server.middlewares.use('/assets', (req, res, next) => {
         let file;
@@ -75,9 +78,14 @@ export default function plugin() {
           return next();
         }
         if (!file.startsWith(ASSETS + path.sep) || !fs.existsSync(file) || !fs.statSync(file).isFile()) return next();
+        // Deze twee bevatten alle dealeradressen; die komen alleen via de API.
+        if (/[\\/]js[\\/](dealers|main)\.js$/i.test(fs.realpathSync.native(file))) return next();
         res.setHeader('Content-Type', TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream');
         fs.createReadStream(file).pipe(res);
       });
+    },
+    configurePreviewServer(server) {
+      portal(server, server.config.preview.port || 4173);
     },
     // In "dev" is er geen prerender die de <head> invult.
     transformIndexHtml(html, ctx) {

@@ -17,6 +17,14 @@
 /react/dist/
 /react/.build/
 
+# Persoonsgegevens: mails van de klant en de gegevens van het dealerportaal
+/emails/
+/portaal-data/
+/CSV/
+/csv/
+/build brief/
+/buildbrief/
+
 # Tijdelijke bestanden
 __pycache__/
 *.pyc

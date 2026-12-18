@@ -11,6 +11,7 @@ export function prerender() {
     name: page.name,
     title: page.title,
     desc: page.desc,
+    noindex: page.noindex,
     hasHero: hasHero(page),
     html: renderToString(
       <StrictMode>

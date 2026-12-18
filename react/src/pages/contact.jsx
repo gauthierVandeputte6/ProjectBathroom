@@ -1,7 +1,7 @@
 import { Fragment } from 'react';
 import { Btns, Crumbs, Cta, Flank, Img, PageHead, Section } from '../components/basics.jsx';
 import { ContactForm, Tabs } from '../components/interactive.jsx';
-import { content, ext, telLink } from '../lib/content.js';
+import { content, telLink } from '../lib/content.js';
 import { page } from './shared.jsx';
 
 function Field({ fid, label, name, kind = 'text', full = false, auto }) {
@@ -39,11 +39,11 @@ export function contact() {
   const s = content.site;
   const t = o.tabs;
 
-  const login = s.login_url ? (
+  const login = (
     <p>
-      Al dealer maar nog geen account? Neem contact met ons op. Hebt u er wel een: <a href={s.login_url} {...ext(s.login_url)}>log in</a>.
+      Al dealer maar nog geen account? <a href="registreren.html">Vraag er een aan</a>. Hebt u er wel een: <a href="portal.html">log in</a>.
     </p>
-  ) : null;
+  );
 
   const panel = (text, body) => (
     <>

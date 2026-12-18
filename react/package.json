@@ -5,7 +5,13 @@
   "scripts": {
     "dev": "vite",
     "build": "node scripts/build.js",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "demo": "node server/cli.js demo",
+    "import": "node server/cli.js import",
+    "support": "node server/cli.js support",
+    "link": "node server/cli.js link",
+    "test": "node --test"
   },
   "dependencies": {
     "leaflet": "1.9.4",

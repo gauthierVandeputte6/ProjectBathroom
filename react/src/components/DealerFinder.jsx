@@ -1,76 +1,42 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { api } from '../lib/api.js';
 import { CountryOptions } from './basics.jsx';
 
 const PAGE = 24;
 const COUNTRY = { BE: 'België', NL: 'Nederland', LU: 'Luxemburg', FR: 'Frankrijk', CH: 'Zwitserland', DE: 'Duitsland', IN: 'India' };
 const LOADING = 'Dealers in de buurt worden gezocht…';
 
-const hasCoords = (d) => d.y != null && d.x != null;
+// De lijst bevat alleen naam en gemeente. Straat, telefoon en e-mail (`details`) komen
+// pas van de server nadat de bezoeker er zelf om vraagt.
+const mapsUrl = (d, details) => 'https://www.google.com/maps/search/?api=1&query='
+  + encodeURIComponent([d.n, details.s, `${d.p || ''} ${d.c}`.trim(), COUNTRY[d.l] || d.l].join(', '));
 
-function km(a, b) {
-  const rad = Math.PI / 180;
-  const h = Math.sin(((b.y - a.y) * rad) / 2) ** 2
-    + Math.cos(a.y * rad) * Math.cos(b.y * rad) * Math.sin(((b.x - a.x) * rad) / 2) ** 2;
-  return 12742 * Math.asin(Math.sqrt(h));
-}
+const REVEAL = 'Toon adresgegevens';
 
-// Franse postcodes die niet in de lijst staan: gemiddelde van de dealers in hetzelfde departement.
-function fromDealers(dealers, land, code) {
-  const near = dealers.filter((d) => d.l === land && d.y != null && String(d.p).slice(0, 2) === code.slice(0, 2));
-  if (!near.length) return null;
-  const sum = near.reduce((acc, d) => ({ y: acc.y + d.y, x: acc.x + d.x }), { y: 0, x: 0 });
-  return { y: sum.y / near.length, x: sum.x / near.length };
-}
-
-function loadPostcodes(land) {
-  return new Promise((done) => {
-    if (window.PC && window.PC[land]) {
-      done();
-      return;
-    }
-    const script = document.createElement('script');
-    script.src = `assets/js/postcodes-${land.toLowerCase()}.js`;
-    script.onload = done;
-    script.onerror = done;
-    document.head.appendChild(script);
-  });
-}
-
-async function locate(dealers, country, raw) {
-  const t = raw.replace(/\s+/g, '').toUpperCase().replace(/^L-/, '');
-  const land = country || (/^\d{4}$/.test(t) ? 'BE' : '');
-  const pattern = land === 'NL' ? /^(\d{4})[A-Z]{0,2}$/ : land === 'FR' ? /^\d{5}$/ : /^\d{4}$/;
-  const m = t.match(pattern);
-  if (!m) return null;
-  const code = m[1] || m[0];
-  await loadPostcodes(land);
-  const entry = window.PC?.[land]?.[code];
-  if (entry) return { y: entry[0], x: entry[1], label: code + (entry[2] ? ' ' + entry[2] : '') };
-  const guess = land === 'FR' ? fromDealers(dealers, land, code) : null;
-  return guess ? { ...guess, label: code } : null;
-}
-
-const mapsUrl = (d) => 'https://www.google.com/maps/search/?api=1&query='
-  + encodeURIComponent([d.n, d.s, `${d.p || ''} ${d.c}`.trim(), COUNTRY[d.l] || d.l].join(', '));
-
-const mailOf = (d) => [...d.e].reverse().join('');
-
-function DealerCard({ dealer: d, dist, rank }) {
+function DealerCard({ dealer: d, dist, rank, address, onReveal }) {
+  const details = address?.details;
   return (
     <li className={rank ? 'dealer dealer--top' : 'dealer'}>
       {rank ? <div className="badge">{rank === 1 ? 'Dichtstbij' : 'Dichtbij'}</div> : null}
       <h3>{d.n}</h3>
       {dist !== null && <div className="dist">± {Math.max(1, Math.round(dist))} km</div>}
-      <address>
-        {d.s}<br />
-        {(d.p ? d.p + ' ' : '') + d.c}
-        {d.l !== 'BE' && <><br />{COUNTRY[d.l] || d.l}</>}
-      </address>
-      <p>
-        {d.t && <><a href={'tel:' + d.tl}>{d.t}</a><br /></>}
-        {d.e && <a href={'mailto:' + mailOf(d)}>{mailOf(d)}</a>}
-      </p>
-      <a className="btn" href={mapsUrl(d)} target="_blank" rel="noopener">Route</a>
+      <div aria-live="polite">
+        <address>
+          {details && <>{details.s}<br /></>}
+          {(d.p ? d.p + ' ' : '') + d.c}
+          {d.l !== 'BE' && <><br />{COUNTRY[d.l] || d.l}</>}
+        </address>
+        {details && (
+          <p>
+            {details.t && <><a href={'tel:' + details.tl}>{details.t}</a><br /></>}
+            {details.e && <a href={'mailto:' + details.e}>{details.e}</a>}
+          </p>
+        )}
+        {address?.error && <p>{address.error}</p>}
+      </div>
+      {details
+        ? <a className="btn" href={mapsUrl(d, details)} target="_blank" rel="noopener">Route</a>
+        : <button type="button" className="btn" disabled={Boolean(address?.pending)} onClick={() => onReveal(d.id)}>{REVEAL}</button>}
     </li>
   );
 }
@@ -82,12 +48,27 @@ function node(tag, text, attrs) {
   return el;
 }
 
-function popup(d) {
+function popup(d, address, onReveal) {
   const el = node('div', '', { class: 'pin' });
   const place = (d.p ? d.p + ' ' : '') + d.c + (d.l !== 'BE' ? ', ' + (COUNTRY[d.l] || d.l) : '');
-  el.append(node('strong', d.n), node('br'), d.s, node('br'), place);
-  if (d.t) el.append(node('br'), node('a', d.t, { href: 'tel:' + d.tl }));
-  el.append(node('br'), node('a', 'Route', { href: mapsUrl(d), target: '_blank', rel: 'noopener' }));
+  const details = address?.details;
+  el.append(node('strong', d.n), node('br'));
+  if (details) el.append(details.s, node('br'));
+  el.append(place, node('br'));
+  if (details) {
+    if (details.t) el.append(node('a', details.t, { href: 'tel:' + details.tl }), node('br'));
+    if (details.e) el.append(node('a', details.e, { href: 'mailto:' + details.e }), node('br'));
+    el.append(node('a', 'Route', { href: mapsUrl(d, details), target: '_blank', rel: 'noopener' }));
+  } else {
+    if (address?.error) el.append(address.error, node('br'));
+    const button = node('button', REVEAL, { type: 'button', class: 'btn' });
+    button.addEventListener('click', () => {
+      // Niet meteen hertekenen: Leaflet sluit de popup als de aangeklikte knop al weg is.
+      button.disabled = true;
+      onReveal();
+    });
+    el.append(button);
+  }
   return el;
 }
 
@@ -95,20 +76,33 @@ const DOT = { radius: 6, color: '#f8f6f3', weight: 2, fillColor: '#120000', fill
 const DOT_TOP = { radius: 9, weight: 3, fillColor: '#120000', color: '#fff' };
 
 export default function DealerFinder({ phone }) {
-  const [dealers, setDealers] = useState(null);
-  const [query, setQuery] = useState({ origin: null, shown: PAGE, message: '' });
+  // Resultaat van de laatste zoekopdracht: enkel de dichtstbijzijnde dealers, nooit de hele lijst.
+  const [query, setQuery] = useState({ origin: null, items: [], shown: PAGE, message: '' });
   const [mounted, setMounted] = useState(false);
   const [mapReady, setMapReady] = useState(false);
+  const [addresses, setAddresses] = useState({});
+  const known = useRef(addresses);
   const input = useRef(null);
   const select = useRef(null);
   const mapEl = useRef(null);
   const map = useRef(null);
-  const data = useRef(null);
   const busy = useRef(0);
 
-  const load = useCallback(() => {
-    if (!data.current) data.current = import('virtual:dealers').then((m) => m.default);
-    return data.current;
+  // Eén aanvraag per dealer, gedeeld door de kaartjes en de popups.
+  const reveal = useCallback((id) => {
+    const entry = known.current[id];
+    if (entry?.details) return Promise.resolve();
+    if (entry?.pending) return entry.pending;
+    const store = (next) => {
+      known.current = { ...known.current, [id]: next };
+      setAddresses(known.current);
+    };
+    const pending = api('dealers/details', { id }).then(
+      (details) => store({ details }),
+      (error) => store({ error: error.message }),
+    );
+    store({ pending });
+    return pending;
   }, []);
 
   const sitePhone = useRef(phone || '');
@@ -118,55 +112,55 @@ export default function DealerFinder({ phone }) {
     sitePhone.current = document.querySelector('a[href^="tel:"]')?.textContent || phone || '';
   }, [phone]);
 
+  const failed = () => `De dealers konden niet opgezocht worden. Probeer het later opnieuw of bel ons op ${sitePhone.current}.`;
+  const empty = { origin: null, items: [], shown: PAGE };
+
   const search = useCallback(async () => {
     const raw = input.current.value.trim();
     const country = select.current.value;
     const id = ++busy.current;
     if (!raw) {
-      setQuery({ origin: null, shown: PAGE, message: '' });
+      setQuery({ ...empty, message: '' });
       input.current.focus();
       return;
     }
     setQuery((q) => ({ ...q, shown: PAGE, message: LOADING }));
-    const found = await locate(await load(), country, raw);
+    let found;
+    try {
+      found = await api('dealers/search', { country, q: raw });
+    } catch (error) {
+      if (id === busy.current) setQuery({ ...empty, message: error.status === 429 ? error.message : failed() });
+      return;
+    }
     if (id !== busy.current) return;
     setQuery({
-      origin: found,
+      origin: found.origin,
+      items: found.items,
       shown: PAGE,
-      message: found ? '' : `Wij vonden de postcode “${raw}” niet. Controleer de postcode en het land, of bel ons op ${sitePhone.current} en wij helpen u verder.`,
+      message: found.origin ? '' : `Wij vonden de postcode “${raw}” niet. Controleer de postcode en het land, of bel ons op ${sitePhone.current} en wij helpen u verder.`,
     });
-  }, [load]);
+  }, []);
 
-  // Gegevens laden en ?land= / ?pc= uit het adres overnemen.
+  // ?land= / ?pc= uit het adres overnemen.
   useEffect(() => {
-    let alive = true;
     setMounted(true);
     const params = new URLSearchParams(location.search);
     const land = params.get('land');
     if (/^(BE|NL|LU|FR)$/.test(land || '')) select.current.value = land;
-    load().then((list) => {
-      if (!alive) return;
-      setDealers(list);
-      const pc = params.get('pc');
-      if (pc) {
-        input.current.value = pc;
-        search();
-      }
-    });
-    return () => {
-      alive = false;
-    };
-  }, [load, search]);
+    const pc = params.get('pc');
+    if (pc) {
+      input.current.value = pc;
+      search();
+    }
+  }, [search]);
 
-  // Kaart opbouwen zodra de dealers geladen zijn.
+  // Kaart één keer opbouwen; de markeringen volgen de zoekopdracht.
   useEffect(() => {
-    if (!dealers) return undefined;
     let alive = true;
     import('leaflet').then((module) => {
       if (!alive) return;
       const L = module.default || module;
       const el = mapEl.current;
-      const placed = dealers.filter(hasCoords);
       const view = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.25, zoomDelta: 0.5 });
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
         maxZoom: 18,
@@ -176,20 +170,9 @@ export default function DealerFinder({ phone }) {
       const disable = () => view.scrollWheelZoom.disable();
       el.addEventListener('mousedown', enable);
       el.addEventListener('mouseleave', disable);
-
-      const markers = new Map();
-      placed.forEach((d) => {
-        const marker = L.circleMarker([d.y, d.x], { ...DOT })
-          .bindPopup(popup(d), { closeButton: true, autoPanPadding: [30, 30] })
-          .bindTooltip(node('span', d.n + ' · ' + d.c), { direction: 'top', offset: [0, -6] })
-          .addTo(view);
-        markers.set(d, marker);
-      });
-      const local = placed.filter((d) => ['BE', 'LU', 'NL'].includes(d.l));
-      const home = L.latLngBounds((local.length ? local : placed).map((d) => [d.y, d.x]));
+      const home = L.latLngBounds([[49.4, 2.5], [53.6, 7.3]]);
       view.fitBounds(home, { padding: [12, 12] });
-
-      map.current = { L, view, markers, home, pin: null, off: () => {
+      map.current = { L, view, layer: L.layerGroup().addTo(view), home, pin: null, off: () => {
         el.removeEventListener('mousedown', enable);
         el.removeEventListener('mouseleave', disable);
       } };
@@ -204,53 +187,47 @@ export default function DealerFinder({ phone }) {
       }
       setMapReady(false);
     };
-  }, [dealers]);
+  }, []);
 
-  const { origin, shown, message } = query;
-  const placed = dealers ? dealers.filter(hasCoords) : [];
-  // zoals main.js: zonder gevonden postcode blijft de lijst leeg
-  const rows = dealers && origin
-    ? placed.map((d) => ({ d, dist: km(origin, d) })).sort((a, b) => a.dist - b.dist)
-    : [];
+  const { origin, items, shown, message } = query;
+  const rows = origin ? items.map((d) => ({ d, dist: d.d })) : [];
 
   // Dichtstbijzijnde dealers en uw postcode op de kaart tonen.
   useEffect(() => {
     if (!mapReady || !map.current) return;
     const state = map.current;
-    const { L, view, markers, home } = state;
-    const top = origin ? rows.slice(0, 3).map((row) => row.d) : [];
-    markers.forEach((marker, d) => {
-      const best = top.includes(d);
-      marker.setStyle(best ? DOT_TOP : DOT);
-      marker.setRadius(best ? DOT_TOP.radius : DOT.radius);
-      if (best) marker.bringToFront();
-    });
+    const { L, view, layer, home } = state;
+    layer.clearLayers();
+    view.closePopup();
     if (state.pin) {
       state.pin.remove();
       state.pin = null;
     }
     if (!origin) {
-      view.closePopup();
       view.fitBounds(home, { padding: [12, 12] });
       return;
     }
+    items.forEach((d, i) => {
+      const best = i < 3;
+      const marker = L.circleMarker([d.y, d.x], best ? { ...DOT, ...DOT_TOP } : { ...DOT })
+        .bindPopup(() => popup(d, known.current[d.id], () => reveal(d.id).then(() => marker.getPopup().update())), { closeButton: true, autoPanPadding: [30, 30] })
+        .bindTooltip(node('span', d.n + ' · ' + d.c), { direction: 'top', offset: [0, -6] })
+        .addTo(layer);
+      if (best) marker.bringToFront();
+    });
     state.pin = L.marker([origin.y, origin.x], {
       icon: L.divIcon({ className: 'origin-pin', html: '<span></span>', iconSize: [22, 22], iconAnchor: [11, 11] }),
       keyboard: false,
       zIndexOffset: 1000,
     }).bindTooltip('Uw postcode', { direction: 'top', offset: [0, -10] }).addTo(view);
-    const bounds = L.latLngBounds([[origin.y, origin.x], ...top.map((d) => [d.y, d.x])]);
+    const bounds = L.latLngBounds([[origin.y, origin.x], ...items.slice(0, 3).map((d) => [d.y, d.x])]);
     view.fitBounds(bounds, { padding: [50, 50], maxZoom: 12 });
-  }, [mapReady, origin]);
+  }, [mapReady, origin, items, reveal]);
 
   let status = '';
   if (message) status = message;
-  else if (dealers) {
-    if (origin) status = 'De dichtstbijzijnde dealers bij ' + origin.label;
-    else status = mapReady
-      ? `Alle ${placed.length} verkooppunten staan op de kaart. Vul uw postcode in om de dichtstbijzijnde te zien.`
-      : 'Vul uw postcode in om de dichtstbijzijnde dealers te zien.';
-  }
+  else if (origin) status = 'De dichtstbijzijnde dealers bij ' + origin.label;
+  else status = 'Vul uw postcode in om de dichtstbijzijnde dealers te zien.';
 
   const onSubmit = (event) => {
     event.preventDefault();
@@ -265,7 +242,7 @@ export default function DealerFinder({ phone }) {
     if (input.current.value.trim()) search();
     else {
       busy.current += 1;
-      setQuery({ origin: null, shown: PAGE, message: '' });
+      setQuery({ ...empty, message: '' });
     }
   };
 
@@ -286,11 +263,11 @@ export default function DealerFinder({ phone }) {
           <button id="dealer-go" className="btn btn--solid" type="submit">Toon dealers in mijn buurt</button>
         </div>
       </form>
-      <div id="dealer-map" className="dealer-map" role="region" aria-label="Kaart met alle Alke-verkooppunten" ref={mapEl} />
+      <div id="dealer-map" className="dealer-map" role="region" aria-label="Kaart met de dichtstbijzijnde Alke-verkooppunten" ref={mapEl} />
       <p id="dealer-status" className="dealer-status" aria-live="polite">{status}</p>
       <ul id="dealer-list" className="dealers">
         {rows.slice(0, shown).map((row, i) => (
-          <DealerCard key={dealers.indexOf(row.d)} dealer={row.d} dist={row.dist} rank={origin && i < 3 ? i + 1 : 0} />
+          <DealerCard key={row.d.id} dealer={row.d} dist={row.dist} rank={origin && i < 3 ? i + 1 : 0} address={addresses[row.d.id]} onReveal={reveal} />
         ))}
       </ul>
       <div className="more">

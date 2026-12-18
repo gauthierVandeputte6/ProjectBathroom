@@ -127,7 +127,7 @@ function Menu({ active, open, onClose, menuRef, closeRef }) {
       <a href="index.html" aria-current="true" lang="nl">NL</a>
       {site.fr_url && <a href={site.fr_url} lang="fr" hrefLang="fr" {...ext(site.fr_url)}>FR</a>}
     </div>,
-    ...[['Dealer log in', site.login_url], ['Facebook', site.facebook], ['Instagram', site.instagram]]
+    ...[['Dealer log in', 'portal.html'], ['Registreren', 'registreren.html'], ['Facebook', site.facebook], ['Instagram', site.instagram]]
       .filter(([, url]) => url)
       .map(([label, url]) => <a key={label} href={url} {...ext(url)}>{label}</a>),
   ];
@@ -178,7 +178,8 @@ function Footer() {
       ['Service aanvraag', 'contact.html#service'],
       ['Onderhoud', 'onderhoud.html'],
       ['Montagehandleiding', 'doc:assembly'],
-      ['Dealer log in', site.login_url],
+      ['Dealer log in', 'portal.html'],
+      ['Dealer registreren', 'registreren.html'],
     ]],
   ];
 

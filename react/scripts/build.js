@@ -26,6 +26,7 @@ function head(page) {
   return [
     `<title>${title}</title>`,
     `<meta name="description" content="${desc}">`,
+    ...(page.noindex ? ['<meta name="robots" content="noindex">'] : []),
     `<meta property="og:title" content="${title}">`,
     `<meta property="og:description" content="${desc}">`,
     '<meta name="theme-color" content="#f8f6f3">',
